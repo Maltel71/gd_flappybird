@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://duao1is687lcv"]
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_hnlrx"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_umsia"]
 [ext_resource type="Resource" uid="uid://bcqo1xk2x3aco" path="res://day/1_wednesday/bison/bruno/visuract_graphs/bruno_game_over_menu_Bruno_GameOver_Menu.tres" id="2_ttkhx"]
 [ext_resource type="Resource" uid="uid://dqlye2l1e2b6j" path="res://day/1_wednesday/bison/bruno/visuract_graphs/bruno_game_over_menu_Restart.tres" id="3_sqxfc"]
+[ext_resource type="Texture2D" uid="uid://b6dclh6i13qi4" path="res://day/1_wednesday/bison/bruno/sprites/bruno_bg.png" id="4_r6183"]
 
 [node name="Bruno_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +13,39 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_umsia")
 script = ExtResource("1_hnlrx")
 graph = ExtResource("2_ttkhx")
 
+[node name="BrunoMenuBg" type="Sprite2D" parent="." unique_id=1497492417]
+position = Vector2(959, 534)
+texture = ExtResource("4_r6183")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
+offset_left = 798.0
+offset_top = 270.0
+offset_right = 1123.0
 offset_bottom = 358.0
-text = "game over"
+theme_override_colors/font_outline_color = Color(0.7151409, 0.52562076, 0.39019486, 1)
+text = "Game Over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 877.0
+offset_top = 373.0
+offset_right = 1023.0
+offset_bottom = 461.0
+theme_override_colors/font_outline_color = Color(0.7151409, 0.52562076, 0.39019486, 1)
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 848.0
+offset_top = 491.0
+offset_right = 1086.0
+offset_bottom = 574.0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+text = "Restart?"
 script = ExtResource("1_hnlrx")
 graph = ExtResource("3_sqxfc")

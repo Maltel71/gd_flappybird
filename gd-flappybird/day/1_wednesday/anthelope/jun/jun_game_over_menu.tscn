@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://4vkgyya6k6vq"]
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_i3fqs"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_xt1vn"]
 [ext_resource type="Resource" uid="uid://bto15fk2sqk5y" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_game_over_menu_Jun_GameOver_Menu.tres" id="2_1x46o"]
 [ext_resource type="Resource" uid="uid://58j0017qsrqx" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_game_over_menu_Restart.tres" id="3_6gkof"]
+[ext_resource type="Texture2D" uid="uid://dui3m6gt84qvu" path="res://day/1_wednesday/anthelope/jun/sprites/jun_bakgrund_blue.png" id="4_4dx3p"]
 
 [node name="Jun_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +13,36 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_xt1vn")
 script = ExtResource("1_i3fqs")
 graph = ExtResource("2_1x46o")
 
+[node name="JunMenuBg" type="Sprite2D" parent="." unique_id=1081493252]
+position = Vector2(960, 540)
+texture = ExtResource("4_4dx3p")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+offset_left = 753.0
+offset_top = 243.0
+offset_right = 1101.0
+offset_bottom = 331.0
+text = "Game Over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 845.0
+offset_top = 348.0
+offset_right = 991.0
+offset_bottom = 436.0
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 821.0
+offset_top = 528.0
+offset_right = 1031.0
+offset_bottom = 611.0
+text = "Restart?"
 script = ExtResource("1_i3fqs")
 graph = ExtResource("3_6gkof")

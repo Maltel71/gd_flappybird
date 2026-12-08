@@ -1,13 +1,10 @@
 [gd_scene format=3 uid="uid://dywb4of55mjdi"]
 
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_i3vym"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_oxb2m"]
-<<<<<<<< HEAD:gd-flappybird/day/1_wednesday/anthelope/jiyu/jiyu_game_over_menu.tscn
 [ext_resource type="Resource" uid="uid://d0s2h2eelh4mb" path="res://day/1_wednesday/anthelope/jiyu/visuract_graphs/jiyu_game_over_menu_Jiyu_GameOver_Menu.tres" id="2_yn6r4"]
 [ext_resource type="Resource" uid="uid://b6c64bo4fntp7" path="res://day/1_wednesday/anthelope/jiyu/visuract_graphs/jiyu_game_over_menu_Restart.tres" id="3_3ivhb"]
-========
-[ext_resource type="Resource" uid="uid://d0s2h2eelh4mb" path="res://day/1_wednesday/anthelope/jiyus/visuract_graphs/jiyu_game_over_menu_Jiyu_GameOver_Menu.tres" id="2_yn6r4"]
-[ext_resource type="Resource" uid="uid://b6c64bo4fntp7" path="res://day/1_wednesday/anthelope/jiyus/visuract_graphs/jiyu_game_over_menu_Restart.tres" id="3_3ivhb"]
->>>>>>>> anthelope_jun:gd-flappybird/day/1_wednesday/anthelope/jiyus/jiyu_game_over_menu.tscn
+[ext_resource type="Texture2D" uid="uid://hwytmsasg82o" path="res://day/1_wednesday/anthelope/jiyu/sprites/Jiyu_background.png" id="4_mylum"]
 
 [node name="Jiyu_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -16,31 +13,39 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_i3vym")
 script = ExtResource("1_oxb2m")
 graph = ExtResource("2_yn6r4")
 
+[node name="JiyuMenuBg" type="Sprite2D" parent="." unique_id=20306953]
+position = Vector2(960, 540)
+texture = ExtResource("4_mylum")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
+offset_left = 781.0
+offset_top = 250.0
+offset_right = 1106.0
+offset_bottom = 338.0
+theme_override_colors/font_outline_color = Color(0.46498507, 0.6039067, 0.76107025, 1)
 text = "game over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 876.0
+offset_top = 375.0
+offset_right = 1022.0
+offset_bottom = 463.0
+theme_override_colors/font_outline_color = Color(0.46498507, 0.6039067, 0.76107025, 1)
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 837.0
+offset_top = 502.0
+offset_right = 1075.0
+offset_bottom = 585.0
+text = "Restart?
+"
 script = ExtResource("1_oxb2m")
 graph = ExtResource("3_3ivhb")

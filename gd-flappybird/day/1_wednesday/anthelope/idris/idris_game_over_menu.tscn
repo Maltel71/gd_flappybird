@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://bdnsxyqkhtqc8"]
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_kq501"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_ul8nc"]
 [ext_resource type="Resource" uid="uid://by03ss7sy35t" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_game_over_menu_Idris_GameOver_Menu.tres" id="2_2tot8"]
 [ext_resource type="Resource" uid="uid://dq4nixek0n6f4" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_game_over_menu_Restart.tres" id="3_e7goc"]
+[ext_resource type="Texture2D" uid="uid://g6lkurqdytxq" path="res://day/1_wednesday/anthelope/idris/sprites/idris_bg_01.png" id="5_33sna"]
 
 [node name="Idris_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +13,37 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_ul8nc")
 script = ExtResource("1_kq501")
 graph = ExtResource("2_2tot8")
 
+[node name="IdrisMenuBg" type="Sprite2D" parent="." unique_id=422616419]
+position = Vector2(959, 542)
+texture = ExtResource("5_33sna")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+offset_left = 806.0
+offset_top = 255.0
+offset_right = 1131.0
+offset_bottom = 343.0
+text = "Game Over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 896.0
+offset_top = 374.0
+offset_right = 1042.0
+offset_bottom = 462.0
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 859.0
+offset_top = 549.0
+offset_right = 1097.0
+offset_bottom = 632.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Restart?"
 script = ExtResource("1_kq501")
 graph = ExtResource("3_e7goc")

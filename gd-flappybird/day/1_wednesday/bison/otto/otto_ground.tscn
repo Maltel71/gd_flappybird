@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_67gms"]
 [ext_resource type="Resource" uid="uid://b4mpdefr8tnpd" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_ground_Otto_Ground.tres" id="2_ejrhg"]
-[ext_resource type="Texture2D" uid="uid://bbm4r58mca3cd" path="res://malte/sprites/malte_ground_01.png" id="3_j8ud2"]
+[ext_resource type="Texture2D" uid="uid://bfgseole0qqy5" path="res://day/1_wednesday/bison/otto/sprites/otto_vatten.png" id="3_qemar"]
 [ext_resource type="Resource" uid="uid://bbrnpfb3y07y" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_ground_DeathArea.tres" id="4_dhxoh"]
 
 [sub_resource type="Animation" id="Animation_d61ah"]
@@ -62,15 +62,15 @@ autoplay = &"RESET"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=505108508]
 position = Vector2(927, 543)
-texture = ExtResource("3_j8ud2")
+texture = ExtResource("3_qemar")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2092239384]
 position = Vector2(1920, 0)
-texture = ExtResource("3_j8ud2")
+texture = ExtResource("3_qemar")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Sprite2D" unique_id=948471714]
 position = Vector2(3840, 0)
-texture = ExtResource("3_j8ud2")
+texture = ExtResource("3_qemar")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1707946921]
 

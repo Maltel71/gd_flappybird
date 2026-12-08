@@ -2,23 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_nukps"]
 [ext_resource type="Resource" uid="uid://bsq7bj8jkbj2q" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_ground_Idris_Ground.tres" id="2_lfcw8"]
-[ext_resource type="Texture2D" uid="uid://bbm4r58mca3cd" path="res://malte/sprites/malte_ground_01.png" id="3_dqp5v"]
+[ext_resource type="Texture2D" uid="uid://cxa6esewc32y8" path="res://day/1_wednesday/anthelope/idris/sprites/idris_mark_01.png" id="3_pd23x"]
 [ext_resource type="Resource" uid="uid://2lgyk628tq67" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_ground_DeathArea.tres" id="4_o3ox6"]
-
-[sub_resource type="Animation" id="Animation_d61ah"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(927, 543)]
-}
 
 [sub_resource type="Animation" id="Animation_jco1m"]
 resource_name = "idris_ground_anim"
@@ -39,7 +24,6 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cuoyp"]
 _data = {
-&"RESET": SubResource("Animation_d61ah"),
 &"idris_ground_anim": SubResource("Animation_jco1m")
 }
 
@@ -61,16 +45,16 @@ libraries/ = SubResource("AnimationLibrary_cuoyp")
 autoplay = &"RESET"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=505108508]
-position = Vector2(927, 543)
-texture = ExtResource("3_dqp5v")
+position = Vector2(734.995, 543)
+texture = ExtResource("3_pd23x")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2092239384]
 position = Vector2(1920, 0)
-texture = ExtResource("3_dqp5v")
+texture = ExtResource("3_pd23x")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Sprite2D" unique_id=948471714]
 position = Vector2(3840, 0)
-texture = ExtResource("3_dqp5v")
+texture = ExtResource("3_pd23x")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1707946921]
 

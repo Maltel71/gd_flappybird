@@ -2,23 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_x0p05"]
 [ext_resource type="Resource" uid="uid://d1bj36ooopwqd" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_ground_Jun_Ground.tres" id="2_ea6rm"]
-[ext_resource type="Texture2D" uid="uid://bbm4r58mca3cd" path="res://malte/sprites/malte_ground_01.png" id="3_23d0b"]
+[ext_resource type="Texture2D" uid="uid://b48gc4wtpmoeq" path="res://day/1_wednesday/anthelope/jun/sprites/Jun_ground.png" id="3_3j3d7"]
 [ext_resource type="Resource" uid="uid://dyokbnrhs62m3" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_ground_DeathArea.tres" id="4_n3jjt"]
-
-[sub_resource type="Animation" id="Animation_d61ah"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(927, 543)]
-}
 
 [sub_resource type="Animation" id="Animation_jco1m"]
 resource_name = "jun_ground_anim"
@@ -39,7 +24,6 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cuoyp"]
 _data = {
-&"RESET": SubResource("Animation_d61ah"),
 &"jun_ground_anim": SubResource("Animation_jco1m")
 }
 
@@ -61,16 +45,16 @@ libraries/ = SubResource("AnimationLibrary_cuoyp")
 autoplay = &"RESET"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=505108508]
-position = Vector2(927, 543)
-texture = ExtResource("3_23d0b")
+position = Vector2(734.995, 543)
+texture = ExtResource("3_3j3d7")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2092239384]
 position = Vector2(1920, 0)
-texture = ExtResource("3_23d0b")
+texture = ExtResource("3_3j3d7")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Sprite2D" unique_id=948471714]
 position = Vector2(3840, 0)
-texture = ExtResource("3_23d0b")
+texture = ExtResource("3_3j3d7")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1707946921]
 

@@ -19,6 +19,7 @@ tags = {
 [node name="Ella_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="EllaMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
+z_index = -10
 position = Vector2(959, 543)
 scale = Vector2(1, 1.0055555)
 texture = ExtResource("1_t8yer")
@@ -33,6 +34,7 @@ script = ExtResource("2_sshkx")
 graph = ExtResource("3_2ld41")
 
 [node name="Ella_Ground" parent="." unique_id=291150015 instance=ExtResource("4_txrmc")]
+z_index = 6
 
 [node name="Ella_Player" parent="." unique_id=1006372336 instance=ExtResource("5_y0l6d")]
 position = Vector2(483, 531)
@@ -44,6 +46,8 @@ offset_top = 32.0
 offset_right = 87.0
 offset_bottom = 120.0
 theme = ExtResource("6_1088k")
+theme_override_colors/font_color = Color(0.12156863, 0.31764707, 0.16862746, 1)
+theme_override_colors/font_outline_color = Color(0.6039216, 0.6431373, 0.65882355, 1)
 text = "0"
 
 [node name="EllaStartscreenPanel" type="Sprite2D" parent="." unique_id=1866711377]
@@ -52,4 +56,5 @@ texture = ExtResource("7_47yqh")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1078429363]
 stream = SubResource("AudioStreamWAV_t8yer")
+volume_db = -15.0
 autoplay = true

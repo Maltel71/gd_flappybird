@@ -12,8 +12,8 @@ script = ExtResource("1_vv8pv")
 graph = ExtResource("2_wybth")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=263435689]
-position = Vector2(-1, -7.9999924)
-scale = Vector2(0.26038337, 0.2603834)
+position = Vector2(0.9999999, -24.999998)
+scale = Vector2(0.4281149, 0.42811495)
 texture = ExtResource("3_ncsn8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1705844630]

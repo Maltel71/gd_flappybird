@@ -25,7 +25,6 @@ script = ExtResource("2_ujlow")
 graph = ExtResource("3_ph4ei")
 
 [node name="Otto_Ground" parent="." unique_id=291150015 instance=ExtResource("4_ngwvb")]
-visible = false
 
 [node name="Otto_Player" parent="." unique_id=1006372336 instance=ExtResource("5_77a6s")]
 position = Vector2(483, 531)

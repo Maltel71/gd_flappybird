@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://58j0017qsrqx"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_lrho3"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_lrho3"]
 
 [resource]
 script = ExtResource("1_lrho3")
@@ -21,13 +21,13 @@ nodes = [{
 }, {
 "id": "VN201",
 "params": {
-"scene": "uid://bxhsnelskqiwg"
+"scene": "uid://c7jerrxtpidjv"
 },
-"position": Vector2(1460, 1220),
+"position": Vector2(1640, 1220),
 "type": "Change Scene"
 }]
 connections = [{
 "from": "VN200",
 "to": "VN201"
 }]
-scene_uid = "uid://dbrbgcpuyugke"
+scene_uid = "uid://4vkgyya6k6vq"
