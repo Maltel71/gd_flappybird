@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_64bg6"]
 [ext_resource type="Resource" uid="uid://clps6qwvnsoxh" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_ground_Dhanistha_Ground.tres" id="2_ukoc3"]
-[ext_resource type="Texture2D" uid="uid://bbm4r58mca3cd" path="res://malte/sprites/malte_ground_01.png" id="3_62n4y"]
+[ext_resource type="Texture2D" uid="uid://c4741v86kplca" path="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_marken.png" id="3_xf0dg"]
 [ext_resource type="Resource" uid="uid://eawlmb7pdhng" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_ground_DeathArea.tres" id="4_806hn"]
 
-[sub_resource type="Animation" id="Animation_d61ah"]
+[sub_resource type="Animation" id="Animation_0sedg"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -17,7 +17,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(927, 543)]
+"values": [Vector2(735, 1019)]
 }
 
 [sub_resource type="Animation" id="Animation_jco1m"]
@@ -34,12 +34,12 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 3),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(734.995, 543), Vector2(-1185, 543)]
+"values": [Vector2(735, 1019), Vector2(-1185, 1019)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cuoyp"]
 _data = {
-&"RESET": SubResource("Animation_d61ah"),
+&"RESET": SubResource("Animation_0sedg"),
 &"dhanistha_ground_anim": SubResource("Animation_jco1m")
 }
 
@@ -61,16 +61,16 @@ libraries/ = SubResource("AnimationLibrary_cuoyp")
 autoplay = &"RESET"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=505108508]
-position = Vector2(927, 543)
-texture = ExtResource("3_62n4y")
+position = Vector2(735, 1019)
+texture = ExtResource("3_xf0dg")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2092239384]
 position = Vector2(1920, 0)
-texture = ExtResource("3_62n4y")
+texture = ExtResource("3_xf0dg")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Sprite2D" unique_id=948471714]
 position = Vector2(3840, 0)
-texture = ExtResource("3_62n4y")
+texture = ExtResource("3_xf0dg")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1707946921]
 

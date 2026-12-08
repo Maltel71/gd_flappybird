@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://da3v1nd0wbndn"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_l7mb7"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_l7mb7"]
 
 [resource]
 script = ExtResource("1_l7mb7")
@@ -103,4 +103,4 @@ connections = [{
 "from": "VN18",
 "to": "VN19"
 }]
-scene_uid = "uid://c0enni5rf4yln"
+scene_uid = "uid://kn6psppew6c7"

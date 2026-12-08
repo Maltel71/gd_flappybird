@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://depy5wym02qv8"
-path="res://.godot/imported/dhanistha_bakgrund.png-d243b976e2331b919300a38815eb0689.ctex"
+uid="uid://c8rtkopb5ncf8"
+path="res://.godot/imported/dhanistha_obstacle.png-9dad99c73eefc993d8edd2580a373bdf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://day/1_wednesday/cheetah/dhanisthas/sprites/dhanistha_bakgrund.png"
-dest_files=["res://.godot/imported/dhanistha_bakgrund.png-d243b976e2331b919300a38815eb0689.ctex"]
+source_file="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_obstacle.png"
+dest_files=["res://.godot/imported/dhanistha_obstacle.png-9dad99c73eefc993d8edd2580a373bdf.ctex"]
 
 [params]
 

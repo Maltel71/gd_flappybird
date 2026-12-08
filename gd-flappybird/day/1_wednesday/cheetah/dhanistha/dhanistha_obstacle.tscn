@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_vk7i6"]
 [ext_resource type="Resource" uid="uid://da3v1nd0wbndn" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_obstacle.tres" id="2_dk8ju"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_fyos4"]
+[ext_resource type="Texture2D" uid="uid://c8rtkopb5ncf8" path="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_obstacle.png" id="3_i6one"]
 [ext_resource type="Resource" uid="uid://c1mkufeakk11o" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_scorezone.tres" id="4_bj2nn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -19,12 +19,15 @@ script = ExtResource("1_vk7i6")
 graph = ExtResource("2_dk8ju")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_fyos4")
+position = Vector2(-6, -705.99994)
+scale = Vector2(2.28125, 2.28125)
+texture = ExtResource("3_i6one")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
 position = Vector2(0, 467)
-texture = ExtResource("3_fyos4")
+rotation = -3.1415927
+scale = Vector2(2.2968712, 2.2968712)
+texture = ExtResource("3_i6one")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)

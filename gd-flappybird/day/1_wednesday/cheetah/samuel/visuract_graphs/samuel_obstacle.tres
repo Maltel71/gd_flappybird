@@ -1,54 +1,41 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://bcnkjfsh6ltmj"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_lo2oo"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_lo2oo"]
 
 [resource]
 script = ExtResource("1_lo2oo")
 nodes = [{
-"id": "VN10",
-"params": {},
-"position": Vector2(637.7553, 256.8511),
-"type": "On Ready"
-}, {
 "id": "VN12",
 "params": {
 "listen_for": "dead"
 },
-"position": Vector2(640, 460),
+"position": Vector2(620, 400),
 "type": "On Signal"
 }, {
-"id": "VN14",
+"id": "VN15",
 "params": {
-"repeat": true,
-"seconds": 16.0
+"target": "."
 },
-"position": Vector2(640, 700),
-"type": "On Timer Timeout"
+"position": Vector2(960, 660),
+"type": "Destroy"
 }, {
-"id": "VN16",
+"id": "VN11",
 "params": {
-"kind": "Bodies only",
-"only_named": "Samuel_Player"
+"direction": "Left",
+"flip_to_face": false,
+"speed": 400.0
 },
-"position": Vector2(640, 880),
-"type": "On Body or Area Entered"
+"position": Vector2(960, 140),
+"type": "Launch"
 }, {
-"id": "VN18",
+"id": "VN13",
 "params": {
-"mode": "Set to",
-"scope": "Whole game",
-"value": "On",
-"variable_name": "dead"
+"direction": "Left",
+"flip_to_face": false,
+"speed": 0.0
 },
-"position": Vector2(1380, 880),
-"type": "Remember"
-}, {
-"id": "VN19",
-"params": {
-"signal_name": "dead"
-},
-"position": Vector2(1740, 880),
-"type": "Send Signal"
+"position": Vector2(1000, 400),
+"type": "Launch"
 }, {
 "id": "VN17",
 "params": {
@@ -59,30 +46,71 @@ nodes = [{
 "position": Vector2(1020, 880),
 "type": "Only If"
 }, {
-"id": "VN15",
+"id": "VN18",
 "params": {
-"target": "."
+"mode": "Set to",
+"scope": "Whole game",
+"value": "On",
+"variable_name": "dead"
 },
-"position": Vector2(980, 700),
-"type": "Destroy"
+"position": Vector2(1500, 880),
+"type": "Remember"
 }, {
-"id": "VN13",
+"id": "VN19",
 "params": {
-"direction": "Left",
-"flip_to_face": false,
-"speed": 0.0
+"signal_name": "dead"
 },
-"position": Vector2(980, 460),
-"type": "Launch"
+"position": Vector2(1940, 880),
+"type": "Send Signal"
 }, {
-"id": "VN11",
+"id": "VN16",
 "params": {
-"direction": "Left",
-"flip_to_face": false,
-"speed": 400.0
+"kind": "Bodies only",
+"only_named": "Samuel_Player"
 },
-"position": Vector2(980, 260),
-"type": "Launch"
+"position": Vector2(620, 880),
+"type": "On Body or Area Entered"
+}, {
+"id": "VN14",
+"params": {
+"repeat": true,
+"seconds": 16.0
+},
+"position": Vector2(620, 660),
+"type": "On Timer Timeout"
+}, {
+"id": "VN10",
+"params": {},
+"position": Vector2(620, 140),
+"type": "On Ready"
+}, {
+"id": "VN43",
+"params": {},
+"position": Vector2(620, -140),
+"type": "On Ready"
+}, {
+"id": "VN42",
+"params": {
+"random": true,
+"target": "Top",
+"use_color_ramp": false
+},
+"position": Vector2(980, -140),
+"type": "Set Color"
+}, {
+"id": "VN44",
+"params": {},
+"position": Vector2(620, -400),
+"type": "On Ready"
+}, {
+"id": "VN45",
+"params": {
+"random": true,
+"target": "Bottom",
+"use_color_ramp": false
+},
+"position": Vector2(980, -400),
+"type": "Set Color"
 }]
 connections = [{
 "from": "VN10",
@@ -102,5 +130,11 @@ connections = [{
 }, {
 "from": "VN18",
 "to": "VN19"
+}, {
+"from": "VN43",
+"to": "VN42"
+}, {
+"from": "VN44",
+"to": "VN45"
 }]
 scene_uid = "uid://dr4t0prwm07eg"

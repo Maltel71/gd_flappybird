@@ -1,15 +1,10 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://cqjhte2vmxjbd"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_iy04t"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_iy04t"]
 
 [resource]
 script = ExtResource("1_iy04t")
 nodes = [{
-"id": "VN132",
-"params": {},
-"position": Vector2(527.9264, 231.94885),
-"type": "On Ready"
-}, {
 "id": "VN133",
 "params": {
 "mode": "Set to",
@@ -17,27 +12,8 @@ nodes = [{
 "value": "0",
 "variable_name": "score"
 },
-"position": Vector2(880, 240),
+"position": Vector2(880, 140),
 "type": "Remember"
-}, {
-"id": "VN134",
-"params": {
-"mode": "Set to",
-"scope": "Whole game",
-"value": "Off",
-"variable_name": "started"
-},
-"position": Vector2(1240, 240),
-"type": "Remember"
-}, {
-"id": "VN135",
-"params": {
-"label": "Score_Label",
-"show": "Value",
-"value": "score"
-},
-"position": Vector2(1600, 240),
-"type": "Show Text"
 }, {
 "id": "VN137",
 "params": {
@@ -49,18 +25,11 @@ nodes = [{
 "position": Vector2(880, 460),
 "type": "Remember"
 }, {
-"id": "VN138",
-"params": {
-"seconds": 0.5
-},
-"position": Vector2(1240, 460),
-"type": "Wait"
-}, {
 "id": "VN139",
 "params": {
-"scene": "uid://dbrbgcpuyugke"
+"scene": "uid://ypwm8kbmgfd7"
 },
-"position": Vector2(1600, 460),
+"position": Vector2(1660, 460),
 "type": "Change Scene"
 }, {
 "id": "VN136",
@@ -98,16 +67,6 @@ nodes = [{
 "variable_name": "obst_speed"
 },
 "position": Vector2(880, 960),
-"type": "Remember"
-}, {
-"id": "VN152",
-"params": {
-"mode": "Set to",
-"scope": "Whole game",
-"value": "100",
-"variable_name": "rand_y"
-},
-"position": Vector2(1240, 960),
 "type": "Remember"
 }, {
 "id": "VN153",
@@ -196,6 +155,47 @@ nodes = [{
 },
 "position": Vector2(900, 1700),
 "type": "Visibility"
+}, {
+"id": "VN152",
+"params": {
+"mode": "Set to",
+"scope": "Whole game",
+"value": "100",
+"variable_name": "rand_y"
+},
+"position": Vector2(1320, 960),
+"type": "Remember"
+}, {
+"id": "VN132",
+"params": {},
+"position": Vector2(540, 140),
+"type": "On Ready"
+}, {
+"id": "VN134",
+"params": {
+"mode": "Set to",
+"scope": "Whole game",
+"value": "Off",
+"variable_name": "started"
+},
+"position": Vector2(1280, 140),
+"type": "Remember"
+}, {
+"id": "VN135",
+"params": {
+"label": "Score_Label",
+"show": "Value",
+"value": "score"
+},
+"position": Vector2(1680, 140),
+"type": "Show Text"
+}, {
+"id": "VN138",
+"params": {
+"seconds": 0.5
+},
+"position": Vector2(1300, 460),
+"type": "Wait"
 }]
 connections = [{
 "from": "VN132",

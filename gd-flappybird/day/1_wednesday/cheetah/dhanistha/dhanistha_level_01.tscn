@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c2u1xxlfnx3xy"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_s1hmh"]
+[ext_resource type="Texture2D" uid="uid://depy5wym02qv8" path="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_bakgrund.png" id="1_ht05w"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_6ycoi"]
 [ext_resource type="Resource" uid="uid://v758m26lcn7m" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_level_01_Spawner.tres" id="3_kl0ij"]
 [ext_resource type="PackedScene" uid="uid://bp76410csh4ad" path="res://day/1_wednesday/cheetah/dhanistha/dhanistha_ground.tscn" id="4_l54ar"]
@@ -11,8 +11,9 @@
 [node name="Dhanistha_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="DhanisthaMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_s1hmh")
+position = Vector2(959, 540.00006)
+scale = Vector2(1, 1.0018519)
+texture = ExtResource("1_ht05w")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)

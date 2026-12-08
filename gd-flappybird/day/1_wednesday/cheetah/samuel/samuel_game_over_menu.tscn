@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_hjttd"]
 [ext_resource type="Resource" uid="uid://chi6xevtrejp3" path="res://day/1_wednesday/cheetah/samuel/visuract_graphs/samuel_game_over_menu_Samuel_GameOver_Menu.tres" id="2_3ijbs"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="3_n0alp"]
 [ext_resource type="Resource" uid="uid://br5yc764gfx0u" path="res://day/1_wednesday/cheetah/samuel/visuract_graphs/samuel_game_over_menu_Restart.tres" id="3_xnvtt"]
+[ext_resource type="Texture2D" uid="uid://dqqo1vdmjs2bt" path="res://day/1_wednesday/cheetah/samuel/sprites/samuel_backg_01.png" id="5_m60oc"]
+[ext_resource type="Texture2D" uid="uid://cpok20af7jfmi" path="res://day/1_wednesday/cheetah/samuel/sprites/samuel_backg_fog_01.png" id="6_gdiw8"]
 
 [node name="Samuel_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -20,26 +23,40 @@ graph = ExtResource("2_3ijbs")
 
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+offset_left = 1362.0
+offset_top = 645.0
+offset_right = 1728.0
+offset_bottom = 733.0
+theme = ExtResource("3_n0alp")
+text = "GAME OVER"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 1476.0
+offset_top = 749.0
+offset_right = 1622.0
+offset_bottom = 837.0
+theme = ExtResource("3_n0alp")
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 1444.0
+offset_top = 916.0
+offset_right = 1682.0
+offset_bottom = 999.0
+theme = ExtResource("3_n0alp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Restart?"
 script = ExtResource("1_hjttd")
 graph = ExtResource("3_xnvtt")
+
+[node name="SamuelMenuBg" type="Sprite2D" parent="." unique_id=1611467923]
+z_index = -20
+position = Vector2(1561, 866)
+scale = Vector2(1, 1.012037)
+texture = ExtResource("5_m60oc")
+
+[node name="SamuelBackgFog01" type="Sprite2D" parent="." unique_id=2048805503]
+position = Vector2(1561, 859)
+texture = ExtResource("6_gdiw8")

@@ -101,6 +101,31 @@ nodes = [{
 },
 "position": Vector2(240, 580),
 "type": "On Button Pressed"
+}, {
+"id": "VN190",
+"params": {
+"button": "Space",
+"mode": "When pressed"
+},
+"position": Vector2(520, 1400),
+"type": "On Button Pressed"
+}, {
+"id": "VN191",
+"params": {
+"mode": "Set to",
+"scope": "Whole game",
+"value": "On",
+"variable_name": "started"
+},
+"position": Vector2(880, 1400),
+"type": "Remember"
+}, {
+"id": "VN192",
+"params": {
+"signal_name": "start"
+},
+"position": Vector2(1240, 1400),
+"type": "Send Signal"
 }]
 connections = [{
 "from": "VN2",
@@ -126,5 +151,11 @@ connections = [{
 }, {
 "from": "VN179",
 "to": "VN9"
+}, {
+"from": "VN190",
+"to": "VN191"
+}, {
+"from": "VN191",
+"to": "VN192"
 }]
 scene_uid = "uid://dc5kbxk0ctx0w"

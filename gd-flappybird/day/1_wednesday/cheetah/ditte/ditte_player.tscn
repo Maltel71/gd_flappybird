@@ -2,18 +2,44 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_15xrm"]
 [ext_resource type="Resource" uid="uid://dyt6pc2nlhbxt" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_player_Ditte_Player.tres" id="2_ilyo6"]
-[ext_resource type="Texture2D" uid="uid://cteae61065f6t" path="res://malte/sprites/malte_bird_01.png" id="3_ph6ya"]
+[ext_resource type="Texture2D" uid="uid://bar03pqabttjo" path="res://day/1_wednesday/cheetah/ditte/sprites/flame carecter/f1 down.png" id="3_a8n5n"]
+[ext_resource type="Texture2D" uid="uid://bk1lijy5htrr6" path="res://day/1_wednesday/cheetah/ditte/sprites/flame carecter/f2 mittel down.png" id="4_70a5b"]
+[ext_resource type="Texture2D" uid="uid://cy8axf4flah0r" path="res://day/1_wednesday/cheetah/ditte/sprites/flame carecter/f3 mittel.png" id="5_ucmhf"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mlerw"]
 radius = 46.043457
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q2j6n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_a8n5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_70a5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ucmhf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Ditte_Player" type="RigidBody2D" unique_id=1006372336 groups=["player"]]
 script = ExtResource("1_15xrm")
 graph = ExtResource("2_ilyo6")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=263435689]
-texture = ExtResource("3_ph6ya")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1705844630]
 position = Vector2(-6, -5)
 shape = SubResource("CircleShape2D_mlerw")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=713906322]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node2D" unique_id=1959690149]
+position = Vector2(-90.00002, -29.999994)
+rotation = -0.45709875
+scale = Vector2(0.7065747, 0.7065747)
+sprite_frames = SubResource("SpriteFrames_q2j6n")
+autoplay = "default"
+frame_progress = 0.30966634

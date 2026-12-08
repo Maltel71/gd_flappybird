@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8rtkopb5ncf8"
-path="res://.godot/imported/dhanistha_obstacle.png-ddfe2f3bbf9c6d00abaea6ac616728dd.ctex"
+uid="uid://c4741v86kplca"
+path="res://.godot/imported/dhanistha_marken.png-f02de9f9f3d446519fbbf9755db94b6b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://day/1_wednesday/cheetah/dhanisthas/sprites/dhanistha_obstacle.png"
-dest_files=["res://.godot/imported/dhanistha_obstacle.png-ddfe2f3bbf9c6d00abaea6ac616728dd.ctex"]
+source_file="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_marken.png"
+dest_files=["res://.godot/imported/dhanistha_marken.png-f02de9f9f3d446519fbbf9755db94b6b.ctex"]
 
 [params]
 

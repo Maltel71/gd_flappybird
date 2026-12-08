@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://b5nw1xmje02ef"]
 
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_5ouyp"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_d5suf"]
 [ext_resource type="Resource" uid="uid://buiprau0dulek" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_game_over_menu_Ditte_GameOver_Menu.tres" id="2_tq3qv"]
 [ext_resource type="Resource" uid="uid://t4mu7n0txaqb" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_game_over_menu_Restart.tres" id="3_0sqq5"]
+[ext_resource type="Texture2D" uid="uid://2q0622im3ln0" path="res://day/1_wednesday/cheetah/ditte/sprites/backgrund/bg.png" id="4_nsw43"]
 
 [node name="Ditte_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +13,41 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_5ouyp")
 script = ExtResource("1_d5suf")
 graph = ExtResource("2_tq3qv")
 
+[node name="DitteMenuBg" type="Sprite2D" parent="." unique_id=1201042586]
+position = Vector2(959, 537)
+texture = ExtResource("4_nsw43")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+offset_left = 777.0
+offset_top = 282.0
+offset_right = 1125.0
+offset_bottom = 370.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.32226643, 0.27204436, 0.65456706, 1)
+text = "Game Over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 870.0
+offset_top = 387.0
+offset_right = 1016.0
+offset_bottom = 475.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.32226643, 0.27204436, 0.65456706, 1)
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 834.0
+offset_top = 540.0
+offset_right = 1072.0
+offset_bottom = 623.0
+theme_override_colors/font_color = Color(0.32156864, 0.27058825, 0.654902, 1)
+text = "Restart?"
 script = ExtResource("1_d5suf")
 graph = ExtResource("3_0sqq5")

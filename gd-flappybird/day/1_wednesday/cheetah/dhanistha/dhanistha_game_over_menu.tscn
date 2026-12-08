@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://e2otahq85jy8"]
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_00wog"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_lfaia"]
 [ext_resource type="Resource" uid="uid://bhrf54ubij6tr" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_game_over_menu_Dhanistha_GameOver_Menu.tres" id="2_0j5nx"]
 [ext_resource type="Resource" uid="uid://qx71g0siek6c" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_game_over_menu_Restart.tres" id="3_dtyue"]
+[ext_resource type="Texture2D" uid="uid://depy5wym02qv8" path="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_bakgrund.png" id="4_skn4o"]
 
 [node name="Dhanistha_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +13,40 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_lfaia")
 script = ExtResource("1_00wog")
 graph = ExtResource("2_0j5nx")
 
+[node name="DhanisthaMenuBg" type="Sprite2D" parent="." unique_id=1580430267]
+position = Vector2(959, 540.00006)
+scale = Vector2(1, 1.0018519)
+texture = ExtResource("4_skn4o")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
+offset_left = 815.0
+offset_top = 264.0
+offset_right = 1140.0
+offset_bottom = 352.0
+theme_override_colors/font_outline_color = Color(0.69411767, 0.4509804, 0.74509805, 1)
 text = "game over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 891.0
+offset_top = 374.0
+offset_right = 1037.0
+offset_bottom = 462.0
+theme_override_colors/font_outline_color = Color(0.69411767, 0.4509804, 0.74509805, 1)
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
+offset_left = 869.0
+offset_top = 573.0
+offset_right = 1079.0
+offset_bottom = 656.0
+theme_override_colors/font_color = Color(0.69411767, 0.4392157, 0.7490196, 1)
 text = "Restart"
 script = ExtResource("1_00wog")
 graph = ExtResource("3_dtyue")
