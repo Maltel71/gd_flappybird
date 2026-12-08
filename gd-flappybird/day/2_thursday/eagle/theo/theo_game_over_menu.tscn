@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://decpxtt56k8cv"]
 
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_8bs5g"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_mb04i"]
 [ext_resource type="Resource" uid="uid://vasq0rqwf6i0" path="res://day/2_thursday/eagle/theo/visuract_graphs/theo_game_over_menu_Theo_GameOver_Menu.tres" id="2_rvggd"]
 [ext_resource type="Texture2D" uid="uid://dj0rcerbh4yq3" path="res://day/2_thursday/eagle/theo/sprites/theo_dimma.png" id="3_fe2a4"]
@@ -14,6 +15,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_8bs5g")
 script = ExtResource("1_mb04i")
 graph = ExtResource("2_rvggd")
 
@@ -23,18 +25,22 @@ texture = ExtResource("3_fe2a4")
 
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+offset_left = 780.0
+offset_top = 180.0
+offset_right = 1146.0
+offset_bottom = 268.0
+theme_override_colors/font_color = Color(0.6862745, 0.18039216, 0.3254902, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "GAME OVER"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 891.0
+offset_top = 301.0
+offset_right = 1037.0
+offset_bottom = 389.0
+theme_override_colors/font_color = Color(0.6862745, 0.18039216, 0.3254902, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]

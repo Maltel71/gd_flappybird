@@ -1,20 +1,20 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://b0w220upjduke"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_efslw"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_efslw"]
 
 [resource]
 script = ExtResource("1_efslw")
 nodes = [{
 "id": "VN10",
 "params": {},
-"position": Vector2(637.7553, 256.8511),
+"position": Vector2(640, 120),
 "type": "On Ready"
 }, {
 "id": "VN12",
 "params": {
 "listen_for": "dead"
 },
-"position": Vector2(640, 460),
+"position": Vector2(640, 420),
 "type": "On Signal"
 }, {
 "id": "VN14",
@@ -66,22 +66,22 @@ nodes = [{
 "position": Vector2(980, 700),
 "type": "Destroy"
 }, {
+"id": "VN11",
+"params": {
+"direction": "Left",
+"flip_to_face": false,
+"speed": 800.0
+},
+"position": Vector2(980, 120),
+"type": "Launch"
+}, {
 "id": "VN13",
 "params": {
 "direction": "Left",
 "flip_to_face": false,
 "speed": 0.0
 },
-"position": Vector2(980, 460),
-"type": "Launch"
-}, {
-"id": "VN11",
-"params": {
-"direction": "Up",
-"flip_to_face": false,
-"speed": 100000.0
-},
-"position": Vector2(980, 260),
+"position": Vector2(1020, 420),
 "type": "Launch"
 }]
 connections = [{

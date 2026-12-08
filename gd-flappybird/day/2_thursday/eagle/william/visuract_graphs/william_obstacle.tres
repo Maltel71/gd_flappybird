@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://dydyqgxtqxd1e"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_hs1ht"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_hs1ht"]
 
 [resource]
 script = ExtResource("1_hs1ht")
@@ -33,32 +33,6 @@ nodes = [{
 "position": Vector2(640, 880),
 "type": "On Body or Area Entered"
 }, {
-"id": "VN18",
-"params": {
-"mode": "Set to",
-"scope": "Whole game",
-"value": "On",
-"variable_name": "dead"
-},
-"position": Vector2(1380, 880),
-"type": "Remember"
-}, {
-"id": "VN19",
-"params": {
-"signal_name": "dead"
-},
-"position": Vector2(1740, 880),
-"type": "Send Signal"
-}, {
-"id": "VN17",
-"params": {
-"scope": "Whole game",
-"test": "is Off",
-"variable_name": "dead"
-},
-"position": Vector2(1020, 880),
-"type": "Only If"
-}, {
 "id": "VN15",
 "params": {
 "target": "."
@@ -72,7 +46,7 @@ nodes = [{
 "flip_to_face": false,
 "speed": 0.0
 },
-"position": Vector2(980, 460),
+"position": Vector2(1100, 440),
 "type": "Launch"
 }, {
 "id": "VN11",
@@ -81,8 +55,34 @@ nodes = [{
 "flip_to_face": false,
 "speed": 400.0
 },
-"position": Vector2(980, 260),
+"position": Vector2(1120, 180),
 "type": "Launch"
+}, {
+"id": "VN18",
+"params": {
+"mode": "Set to",
+"scope": "Whole game",
+"value": "On",
+"variable_name": "dead"
+},
+"position": Vector2(1540, 860),
+"type": "Remember"
+}, {
+"id": "VN17",
+"params": {
+"scope": "Whole game",
+"test": "is Off",
+"variable_name": "dead"
+},
+"position": Vector2(1040, 880),
+"type": "Only If"
+}, {
+"id": "VN19",
+"params": {
+"signal_name": "dead"
+},
+"position": Vector2(1980, 860),
+"type": "Send Signal"
 }]
 connections = [{
 "from": "VN10",

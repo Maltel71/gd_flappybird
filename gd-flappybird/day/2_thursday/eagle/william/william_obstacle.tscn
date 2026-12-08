@@ -6,20 +6,8 @@
 [ext_resource type="Resource" uid="uid://dwpougbpqsdji" path="res://day/2_thursday/eagle/william/visuract_graphs/william_scorezone.tres" id="4_62jpu"]
 [ext_resource type="Texture2D" uid="uid://vkxbgnv7xyj7" path="res://day/2_thursday/eagle/william/sprites/william_dion_hinder.png" id="4_cjtdw"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
-size = Vector2(259, 753)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_jiirm"]
-size = Vector2(259, 636)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0s0vq"]
 size = Vector2(47, 542)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_pipdg"]
-size = Vector2(229, 756)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwf7g"]
-size = Vector2(229, 569)
 
 [node name="William_Obstacle" type="Area2D" unique_id=1233493269]
 script = ExtResource("1_xn1pc")
@@ -36,13 +24,13 @@ position = Vector2(12.000002, 545)
 scale = Vector2(1.1386862, 1.929003)
 texture = ExtResource("4_cjtdw")
 
-[node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
-position = Vector2(-6.5, -697.5)
-shape = SubResource("RectangleShape2D_mlerw")
+[node name="PolygonCollider3" type="CollisionPolygon2D" parent="." unique_id=778795841]
+polygon = PackedVector2Array(-84, -1073, -76, -995, -57, -775, -71, -680, -61, -539, -29, -423, 0, -366, 30, -386, 72, -528, 67, -712, 67, -963, 53, -1075)
 
-[node name="Bottom_Collider" type="CollisionShape2D" parent="." unique_id=726029601]
-position = Vector2(-6.5, 537)
-shape = SubResource("RectangleShape2D_jiirm")
+[node name="PolygonCollider4" type="CollisionPolygon2D" parent="." unique_id=1946395032]
+position = Vector2(-27, -78)
+rotation = 3.1415925
+polygon = PackedVector2Array(-88.99984, -1075, -82.99985, -994, -66.99988, -784, -68.99989, -674, -55.99992, -536, -27.999935, -428, -5.9999676, -361, 27.000034, -387, 71.00008, -529, 65.00011, -716, 64.00014, -955, 54.000164, -1077)
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=1030676976]
 script = ExtResource("1_xn1pc")
@@ -52,15 +40,3 @@ graph = ExtResource("4_62jpu")
 position = Vector2(68.5, -61)
 shape = SubResource("RectangleShape2D_0s0vq")
 debug_color = Color(0.7223907, 0.4787647, 0, 0.41960785)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1049106621]
-
-[node name="Top" type="CollisionShape2D" parent="StaticBody2D" unique_id=58241554]
-position = Vector2(-10.5, -715)
-shape = SubResource("RectangleShape2D_pipdg")
-debug_color = Color(0.9828394, 0, 0.36279765, 0.41960785)
-
-[node name="Bottom" type="CollisionShape2D" parent="StaticBody2D" unique_id=777526969]
-position = Vector2(-3, 558.5)
-shape = SubResource("RectangleShape2D_vwf7g")
-debug_color = Color(0.9828394, 0, 0.36279765, 0.41960785)

@@ -28,10 +28,13 @@ metadata/_edit_lock_ = true
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 764.0
-offset_top = 565.0
-offset_right = 910.0
-offset_bottom = 653.0
+offset_left = 1214.0
+offset_top = 486.00006
+offset_right = 1360.0
+offset_bottom = 574.00006
+scale = Vector2(2.266613, 2.266613)
+theme_override_colors/font_color = Color(0.5058824, 0.5137255, 0.03137255, 1)
+theme_override_colors/font_outline_color = Color(0.05882353, 0.0627451, 0.047058824, 1)
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
@@ -41,10 +44,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -234.0
+offset_left = -263.0
 offset_top = 100.0
-offset_right = -24.0
-offset_bottom = 183.0
+offset_right = 106.0
+offset_bottom = 241.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bbufi")

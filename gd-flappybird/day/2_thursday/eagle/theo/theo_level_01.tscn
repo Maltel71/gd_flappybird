@@ -12,6 +12,7 @@
 [node name="Theo_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="TheoMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
+z_index = -20
 position = Vector2(959, 538)
 texture = ExtResource("1_k1jmw")
 
@@ -54,5 +55,5 @@ text = "(Tryck på space knappen)"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=330685173]
 stream = ExtResource("8_he2tq")
-volume_db = -10.0
+volume_db = -15.0
 autoplay = true

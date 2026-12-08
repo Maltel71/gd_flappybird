@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://cgjjisn0mwljy"]
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_5ogkv"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_q5f7m"]
 [ext_resource type="Resource" uid="uid://dufnquos7pjl8" path="res://day/2_thursday/flamingo/elias/visuract_graphs/elias_game_over_menu_Elias_GameOver_Menu.tres" id="2_kc8qd"]
 [ext_resource type="Resource" uid="uid://dxdvuvnlp5pjr" path="res://day/2_thursday/flamingo/elias/visuract_graphs/elias_game_over_menu_Restart.tres" id="3_in7da"]
+[ext_resource type="Texture2D" uid="uid://c4x2i333ky0b4" path="res://day/2_thursday/flamingo/elias/sprites/elias_background.png" id="4_um8vb"]
+[ext_resource type="Texture2D" uid="uid://otavisf8heoo" path="res://day/2_thursday/flamingo/elias/sprites/elias_restart_button.png" id="5_um8vb"]
+[ext_resource type="Texture2D" uid="uid://drlr7du1scyac" path="res://day/2_thursday/flamingo/elias/sprites/elias_game_over_screen.png" id="7_f0nks"]
 
 [node name="Elias_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +15,39 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_q5f7m")
 script = ExtResource("1_5ogkv")
 graph = ExtResource("2_kc8qd")
 
-[node name="Header" type="Label" parent="." unique_id=1848836727]
-layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+[node name="EliasMenuBg" type="Sprite2D" parent="." unique_id=1756619319]
+position = Vector2(960, 508)
+texture = ExtResource("4_um8vb")
+
+[node name="EliasMenuBg2" type="Sprite2D" parent="." unique_id=1880052441]
+position = Vector2(960, 579)
+rotation = -3.1415927
+texture = ExtResource("4_um8vb")
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 869.0
+offset_top = 426.0
+offset_right = 1015.0
+offset_bottom = 514.0
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 648.0
+offset_top = 573.0
+offset_right = 1284.0
+offset_bottom = 799.0
+icon = ExtResource("5_um8vb")
 script = ExtResource("1_5ogkv")
 graph = ExtResource("3_in7da")
+
+[node name="EliasGameOverScreen" type="Sprite2D" parent="." unique_id=858969227]
+position = Vector2(942, 305)
+texture = ExtResource("7_f0nks")
+region_enabled = true
+region_rect = Rect2(0, 0, 1101, 217.95737)

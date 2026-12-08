@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://0mwncip6bdtv"]
 
-[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_1ryfb"]
+[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_1ryfb"]
 
 [resource]
 script = ExtResource("1_1ryfb")
@@ -111,22 +111,6 @@ nodes = [{
 "position": Vector2(520, 1300),
 "type": "On Timer Timeout"
 }, {
-"id": "VN155",
-"params": {
-"scene": [{
-"offset_x": 0.0,
-"offset_y": 0.0,
-"random_x": 0.0,
-"random_y": 200.0,
-"scene": "uid://dcadj0blbpxk4",
-"spawn_point": "",
-"weight": 1.0,
-"where": "On me"
-}]
-},
-"position": Vector2(1240, 1300),
-"type": "Spawn Scene"
-}, {
 "id": "VN154",
 "params": {
 "scope": "Whole game",
@@ -136,35 +120,6 @@ nodes = [{
 "position": Vector2(880, 1300),
 "type": "Only If"
 }, {
-"id": "VN172",
-"params": {
-"scope": "Whole game",
-"test": "is less than",
-"value": "1000",
-"variable_name": "obst_speed"
-},
-"position": Vector2(1600, 1300),
-"type": "Only If"
-}, {
-"id": "VN173",
-"params": {
-"scope": "Whole game",
-"test": "is On",
-"variable_name": "rand_y"
-},
-"position": Vector2(1600, 1540),
-"type": "Only If"
-}, {
-"id": "VN175",
-"params": {
-"mode": "Add",
-"scope": "Whole game",
-"value": "20",
-"variable_name": "rand_y"
-},
-"position": Vector2(1960, 1540),
-"type": "Remember"
-}, {
 "id": "VN174",
 "params": {
 "mode": "Add",
@@ -172,7 +127,7 @@ nodes = [{
 "value": "10",
 "variable_name": "obst_speed"
 },
-"position": Vector2(1960, 1300),
+"position": Vector2(2340, 1300),
 "type": "Remember"
 }, {
 "id": "VN315",
@@ -196,6 +151,51 @@ nodes = [{
 },
 "position": Vector2(1600, 460),
 "type": "Change Scene"
+}, {
+"id": "VN172",
+"params": {
+"scope": "Whole game",
+"test": "is less than",
+"value": "1000",
+"variable_name": "obst_speed"
+},
+"position": Vector2(1860, 1300),
+"type": "Only If"
+}, {
+"id": "VN173",
+"params": {
+"scope": "Whole game",
+"test": "is On",
+"variable_name": "rand_y"
+},
+"position": Vector2(1860, 1600),
+"type": "Only If"
+}, {
+"id": "VN175",
+"params": {
+"mode": "Add",
+"scope": "Whole game",
+"value": "20",
+"variable_name": "rand_y"
+},
+"position": Vector2(2340, 1600),
+"type": "Remember"
+}, {
+"id": "VN155",
+"params": {
+"scene": [{
+"offset_x": 0.0,
+"offset_y": 0.0,
+"random_x": 0.0,
+"random_y": 200.0,
+"scene": "uid://dcadj0blbpxk4",
+"spawn_point": "",
+"weight": 1.0,
+"where": "On me"
+}]
+},
+"position": Vector2(1360, 1300),
+"type": "Spawn Scene"
 }]
 connections = [{
 "from": "VN132",

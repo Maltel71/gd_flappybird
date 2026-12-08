@@ -31,10 +31,12 @@ texture = ExtResource("3_ggj8o")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)
+scale = Vector2(0.21310435, 1.0033579)
 shape = SubResource("RectangleShape2D_mlerw")
 
 [node name="Bottom_Collider" type="CollisionShape2D" parent="." unique_id=726029601]
-position = Vector2(-6.5, 465)
+position = Vector2(2.999999, 470)
+scale = Vector2(0.21310435, 1.0033579)
 shape = SubResource("RectangleShape2D_mlerw")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=1030676976]
@@ -50,10 +52,12 @@ debug_color = Color(0.7223907, 0.4787647, 0, 0.41960785)
 
 [node name="Top" type="CollisionShape2D" parent="StaticBody2D" unique_id=58241554]
 position = Vector2(-10.5, -715)
+scale = Vector2(0.3305487, 1.0146656)
 shape = SubResource("RectangleShape2D_vwf7g")
 debug_color = Color(0.9828394, 0, 0.36279765, 0.41960785)
 
 [node name="Bottom" type="CollisionShape2D" parent="StaticBody2D" unique_id=777526969]
-position = Vector2(-3, 465)
+position = Vector2(9, 462)
+scale = Vector2(0.3305487, 1.0146656)
 shape = SubResource("RectangleShape2D_vwf7g")
 debug_color = Color(0.9828394, 0, 0.36279765, 0.41960785)

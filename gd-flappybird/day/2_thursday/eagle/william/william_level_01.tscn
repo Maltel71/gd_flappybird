@@ -25,7 +25,7 @@ script = ExtResource("2_nt7qv")
 graph = ExtResource("3_ynrjv")
 
 [node name="William_Ground" parent="." unique_id=291150015 instance=ExtResource("4_d8eo5")]
-position = Vector2(148, 11)
+position = Vector2(148, -4)
 
 [node name="William_Player" parent="." unique_id=1006372336 instance=ExtResource("5_pothw")]
 position = Vector2(486, 528)
@@ -45,4 +45,5 @@ texture = ExtResource("7_dgaju")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1272409128]
 stream = ExtResource("8_dn2n2")
+volume_db = -10.0
 autoplay = true
