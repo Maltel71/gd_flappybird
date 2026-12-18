@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://1o605i4mk5ma" path="res://day/1_wednesday/bison/otto/otto_player.tscn" id="5_77a6s"]
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="6_4pndh"]
 [ext_resource type="Texture2D" uid="uid://dixy7cklx5dh3" path="res://malte/sprites/malte_startscreen_panel.png" id="7_r60i4"]
+[ext_resource type="AudioStream" uid="uid://dnnpmbgdtrb3r" path="res://day/1_wednesday/bison/otto/otto_song.wav" id="8_gbol2"]
 
 [node name="Otto_Level_01" type="Node2D" unique_id=1636437843]
 
@@ -42,3 +43,8 @@ text = "0"
 [node name="OttoStartscreenPanel" type="Sprite2D" parent="." unique_id=1866711377]
 position = Vector2(1096, 477)
 texture = ExtResource("7_r60i4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1428510251]
+stream = ExtResource("8_gbol2")
+volume_db = -10.0
+autoplay = true

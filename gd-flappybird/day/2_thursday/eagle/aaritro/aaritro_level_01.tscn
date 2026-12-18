@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://crk4udm4l10hy"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_qt6ab"]
+[ext_resource type="Texture2D" uid="uid://bcxquq6bh0f03" path="res://day/2_thursday/eagle/aaritro/aaritro_bg.png" id="1_ewwxi"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_jljli"]
 [ext_resource type="Resource" uid="uid://cffu1fcyygtx3" path="res://day/2_thursday/eagle/aaritro/visuract_graphs/aaritro_level_01_Spawner.tres" id="3_t4xpx"]
 [ext_resource type="PackedScene" uid="uid://bvb38j0cmcn52" path="res://day/2_thursday/eagle/aaritro/aaritro_ground.tscn" id="4_g7ugm"]
@@ -11,15 +11,16 @@
 [node name="Aaritro_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="AaritroMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_qt6ab")
+position = Vector2(960, 540)
+texture = ExtResource("1_ewwxi")
+metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)
 metadata/_edit_lock_ = true
 
 [node name="Spawner" type="Node2D" parent="." unique_id=2044363238]
-position = Vector2(2119, 459)
+position = Vector2(2119, 536)
 script = ExtResource("2_jljli")
 graph = ExtResource("3_t4xpx")
 

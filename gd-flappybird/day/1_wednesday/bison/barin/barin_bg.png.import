@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cl3bumfubctah"
-path="res://.godot/imported/agnes_träd.png-a8b50688ad5cd221619fd46beea6aa66.ctex"
+uid="uid://csxji2uxmodsf"
+path="res://.godot/imported/barin_bg.png-b6a4a5a1ae90f32b13fdc790bea8279a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://day/3_friday/jaguar/agnes_visuract_scenes/sprites/agnes_träd.png"
-dest_files=["res://.godot/imported/agnes_träd.png-a8b50688ad5cd221619fd46beea6aa66.ctex"]
+source_file="res://day/1_wednesday/bison/barin/barin_bg.png"
+dest_files=["res://.godot/imported/barin_bg.png-b6a4a5a1ae90f32b13fdc790bea8279a.ctex"]
 
 [params]
 

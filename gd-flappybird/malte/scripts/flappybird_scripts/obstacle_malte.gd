@@ -3,7 +3,8 @@ extends CharacterBody2D
 var speed := -215.0
 #move the obstacle
 func _physics_process(delta: float) -> void:
-	velocity.x = speed
+	Difficulty.tick(get_tree(), delta)
+	velocity.x = speed * Difficulty.speed_mult()
 	move_and_slide()
 	
 	if global_position.x < -200.0:

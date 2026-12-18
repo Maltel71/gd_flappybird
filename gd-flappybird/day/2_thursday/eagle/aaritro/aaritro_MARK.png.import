@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dndg8kxvejf7g"
-path="res://.godot/imported/axel_måne.png-1ac19fe97418a27e1a9cfb441e33471c.ctex"
+uid="uid://bdoi7ktl884bp"
+path="res://.godot/imported/aaritro_MARK.png-2b9fa8c6f9f08556a085656b883ce84c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://day/3_friday/iguana/axel_visuract_scenes/axel_måne.png"
-dest_files=["res://.godot/imported/axel_måne.png-1ac19fe97418a27e1a9cfb441e33471c.ctex"]
+source_file="res://day/2_thursday/eagle/aaritro/aaritro_MARK.png"
+dest_files=["res://.godot/imported/aaritro_MARK.png-2b9fa8c6f9f08556a085656b883ce84c.ctex"]
 
 [params]
 

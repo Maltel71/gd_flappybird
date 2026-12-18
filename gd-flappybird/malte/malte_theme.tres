@@ -15,6 +15,7 @@ border_color = Color(0.06154459, 0.06367182, 0.049785107, 1)
 
 [resource]
 Button/font_sizes/font_size = 60
+Button/styles/hover = null
 Button/styles/normal = SubResource("StyleBoxTexture_oyul8")
 HSlider/styles/grabber_area = SubResource("StyleBoxFlat_7in3y")
 HSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_b30a8")

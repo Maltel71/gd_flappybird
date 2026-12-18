@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://dq3n0o8rgmtln"]
+
+[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_u8s4s"]
+
+[resource]
+script = ExtResource("1_u8s4s")
+nodes = [{
+"id": "VN114",
+"params": {
+"change_colors": false,
+"click_grow": -10.0,
+"click_tilt": 0.0,
+"click_wiggle": true,
+"hover_grow": 10.0,
+"hover_tilt": 3.0,
+"hover_wiggle": true,
+"run_blocks": "When released"
+},
+"position": Vector2(1247.3317, 836.13654),
+"type": "Juicy Button"
+}, {
+"id": "VN115",
+"params": {},
+"position": Vector2(1720, 840),
+"type": "Quit Game"
+}]
+connections = [{
+"from": "VN114",
+"to": "VN115"
+}]
+scene_uid = "uid://cgjjisn0mwljy"

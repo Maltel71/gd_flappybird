@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://d2mq6rddqra0v"
-path="res://.godot/imported/malte_öslåt.wav-7ef2afed9670ff662586a6584a722850.sample"
+path="res://.godot/imported/malte_#U00f6sl#U00e5t.wav-0a7d3494b4e05ee3a7b8eb1ccdbfb4d5.sample"
 
 [deps]
 
-source_file="res://day/1_wednesday/anthelope/jun/malte_öslåt.wav"
-dest_files=["res://.godot/imported/malte_öslåt.wav-7ef2afed9670ff662586a6584a722850.sample"]
+source_file="res://day/1_wednesday/anthelope/jun/malte_#U00f6sl#U00e5t.wav"
+dest_files=["res://.godot/imported/malte_#U00f6sl#U00e5t.wav-0a7d3494b4e05ee3a7b8eb1ccdbfb4d5.sample"]
 
 [params]
 

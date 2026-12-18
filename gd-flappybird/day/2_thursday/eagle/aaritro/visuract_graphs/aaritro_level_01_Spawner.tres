@@ -58,7 +58,7 @@ nodes = [{
 }, {
 "id": "VN139",
 "params": {
-"scene": "uid://dbrbgcpuyugke"
+"scene": "uid://bk75dcqhuxype"
 },
 "position": Vector2(1600, 460),
 "type": "Change Scene"
@@ -124,8 +124,8 @@ nodes = [{
 "offset_x": 0.0,
 "offset_y": 0.0,
 "random_x": 0.0,
-"random_y": 200.0,
-"scene": "uid://c0enni5rf4yln",
+"random_y": 0.0,
+"scene": "uid://jvfs21bb8w18",
 "spawn_point": "",
 "weight": 1.0,
 "where": "On me"

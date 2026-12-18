@@ -65,6 +65,13 @@ var _hovered := false
 var _held_buttons := {}
 var _juice_tween: Tween
 var _tilt_tween: Tween
+## Difficulty (see res://malte/scripts/difficulty.gd).
+## Spawn Scene node ids that run from a repeating timer - these spawn pipes.
+var _pipe_spawn_ids := {}
+## Set on pipes spawned by a pipe spawner, so they speed up with difficulty.
+var _scrolls := false
+## The scrolling ground's AnimationPlayer, sped up with difficulty.
+var _ground_player: Node
 
 
 func _ready() -> void:
@@ -94,8 +101,12 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if _is_grounded():
 		_grounded_at = Time.get_ticks_msec() / 1000.0
+	Difficulty.tick(get_tree(), delta)
 	if _drift != Vector2.ZERO:
-		set("position", get("position") + _drift * delta)
+		var mult := Difficulty.speed_mult() if _scrolls else 1.0
+		set("position", get("position") + _drift * mult * delta)
+	if _ground_player != null and is_instance_valid(_ground_player) and _ground_player.call("is_playing"):
+		_ground_player.set("speed_scale", Difficulty.speed_mult())
 	_run_event("On Every Frame", delta)
 	_run_input_actions(delta)
 	_run_button_events(delta)
@@ -161,7 +172,31 @@ func _start_timers() -> void:
 		timer.one_shot = not params.get("repeat", true)
 		add_child(timer)
 		timer.timeout.connect(_run_chain.bind(n.id, 0.0))
+		## A repeating timer that spawns scenes is a pipe spawner: it spawns
+		## faster as the run gets harder.
+		if not timer.one_shot:
+			var spawns := _spawns_below(n.id, {})
+			if not spawns.is_empty():
+				_pipe_spawn_ids.merge(spawns)
+				timer.timeout.connect(_speed_up_timer.bind(timer, timer.wait_time))
 		timer.start()
+
+
+## Spawn Scene node ids reachable from a node, following connections.
+func _spawns_below(from_id: String, seen: Dictionary) -> Dictionary:
+	var found := {}
+	for c in graph.connections:
+		if c.from != from_id or seen.has(c.to):
+			continue
+		seen[c.to] = true
+		if _find_node(c.to).get("type", "") == "Spawn Scene":
+			found[c.to] = true
+		found.merge(_spawns_below(c.to, seen))
+	return found
+
+
+func _speed_up_timer(timer: Timer, base_seconds: float) -> void:
+	timer.wait_time = Difficulty.spawn_wait(base_seconds)
 
 
 ## On Clicked listens to a button's pressed signal, or a left click on an
@@ -482,7 +517,7 @@ func _execute(node: Dictionary, delta: float) -> bool:
 		"Play Sound":
 			await _play_sound(node.id, params)
 		"Spawn Scene":
-			_spawn_scene(params)
+			_spawn_scene(params, _pipe_spawn_ids.has(node.id))
 		"Change Scene":
 			if params.get("scene", "") != "":
 				get_tree().change_scene_to_file(params.get("scene"))
@@ -592,7 +627,7 @@ func _set_property(params: Dictionary) -> void:
 
 ## Spawns into the running scene rather than under this node, so the copy
 ## survives if the spawner is destroyed.
-func _spawn_scene(params: Dictionary) -> void:
+func _spawn_scene(params: Dictionary, is_pipe := false) -> void:
 	var picked := _pick_scene(params)
 	var path := String(picked.get("scene", ""))
 	if path == "":
@@ -614,6 +649,8 @@ func _spawn_scene(params: Dictionary) -> void:
 	## The copy starts out facing the same way as whatever spawned it.
 	if "facing" in copy:
 		copy.set("facing", facing)
+	if is_pipe and "_scrolls" in copy:
+		copy.set("_scrolls", true)
 
 	if copy is Node2D:
 		var origin: Node = self
@@ -622,6 +659,10 @@ func _spawn_scene(params: Dictionary) -> void:
 		if origin is Node2D:
 			## Offset X is mirrored, so it always means "in front of me".
 			var offset := Vector2((picked.get("offset_x", 0.0) + randf_range(-1.0, 1.0) * picked.get("random_x", 0.0)) * facing, picked.get("offset_y", 0.0) + randf_range(-1.0, 1.0) * picked.get("random_y", 0.0))
+			## Pipes get their height from the shared difficulty instead, so
+			## every level gets the same, growing randomness.
+			if is_pipe:
+				offset.y = picked.get("offset_y", 0.0) + Difficulty.visuract_offset(get_tree())
 			copy.set_deferred("global_position", origin.global_position + offset)
 
 
@@ -704,6 +745,9 @@ func _animate(choice: String, action: String, wait_to_finish := false) -> void:
 			player.call("play")
 		_:
 			player.call("play", parts[1])
+			## The scrolling ground speeds up along with the pipes.
+			if String(parts[1]).to_lower().contains("ground"):
+				_ground_player = player
 			## Chains after this one stay paused until the animation ends.
 			## A looping animation never ends, so this would wait forever.
 			if wait_to_finish and player.has_signal("animation_finished"):
