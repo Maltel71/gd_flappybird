@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="VisuractGraph" format=3 uid="uid://bcthsuxqli0sm"]
 
-[ext_resource type="Script" uid="uid://d1pjsc7pjptsp" path="res://addons/visuract/visuract_graph.gd" id="1_risg3"]
+[ext_resource type="Script" uid="uid://che0y4bsuseqf" path="res://addons/visuract/visuract_graph.gd" id="1_risg3"]
 
 [resource]
 script = ExtResource("1_risg3")
@@ -58,7 +58,7 @@ nodes = [{
 }, {
 "id": "VN139",
 "params": {
-"scene": "uid://dbrbgcpuyugke"
+"scene": "uid://bfkv1v6odogxt"
 },
 "position": Vector2(1600, 460),
 "type": "Change Scene"
@@ -124,8 +124,8 @@ nodes = [{
 "offset_x": 0.0,
 "offset_y": 0.0,
 "random_x": 0.0,
-"random_y": 200.0,
-"scene": "uid://c0enni5rf4yln",
+"random_y": 0.0,
+"scene": "uid://dw28rv4ni73ny",
 "spawn_point": "",
 "weight": 1.0,
 "where": "On me"

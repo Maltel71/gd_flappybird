@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dfemduhwv3ow8"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_p3rp2"]
+[ext_resource type="Texture2D" uid="uid://csxji2uxmodsf" path="res://day/1_wednesday/bison/barin/barin_bg.png" id="1_j4qy7"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_33hsy"]
 [ext_resource type="Resource" uid="uid://bxbw2qshbedn4" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_level_01_Spawner.tres" id="3_xne4u"]
 [ext_resource type="PackedScene" uid="uid://b1nvoghsvyndl" path="res://day/1_wednesday/bison/barin/barin_ground.tscn" id="4_k658p"]
@@ -11,8 +11,8 @@
 [node name="Barin_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="BarinMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_p3rp2")
+position = Vector2(960, 540)
+texture = ExtResource("1_j4qy7")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)

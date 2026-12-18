@@ -3,9 +3,28 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_f6uev"]
 [ext_resource type="Resource" uid="uid://dls1qyqjw3w2o" path="res://day/2_thursday/flamingo/elias/visuract_graphs/elias_player_Elias_Player.tres" id="2_rj8us"]
 [ext_resource type="Texture2D" uid="uid://vktk1kfbvy1r" path="res://day/2_thursday/flamingo/elias/sprites/elias_player.png" id="3_h0aji"]
+[ext_resource type="Texture2D" uid="uid://dm67ecii0di8" path="res://day/2_thursday/flamingo/elias/sprites/vfx_2.png" id="4_q7a1b"]
+[ext_resource type="Texture2D" uid="uid://cjoiomwljsd3y" path="res://day/2_thursday/flamingo/elias/sprites/vfx_1.png" id="5_kgbay"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mlerw"]
 radius = 46.043457
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mlerw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_q7a1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kgbay")
+}],
+"loop": 0,
+"name": &"jump_vfx",
+"speed": 10.0
+}]
 
 [node name="Elias_Player" type="RigidBody2D" unique_id=1006372336 groups=["player"]]
 script = ExtResource("1_f6uev")
@@ -19,3 +38,12 @@ texture = ExtResource("3_h0aji")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1705844630]
 position = Vector2(-6, -5)
 shape = SubResource("CircleShape2D_mlerw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=308580454]
+position = Vector2(0.0020041466, -0.005290754)
+rotation = 1.5423441
+sprite_frames = SubResource("SpriteFrames_mlerw")
+animation = &"jump_vfx"
+frame = 2
+frame_progress = 1.0
+offset = Vector2(34.981712, 99.55133)

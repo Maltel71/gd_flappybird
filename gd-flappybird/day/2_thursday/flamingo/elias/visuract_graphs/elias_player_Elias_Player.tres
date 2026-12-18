@@ -82,6 +82,39 @@ nodes = [{
 "params": {},
 "position": Vector2(280, 40),
 "type": "On Every Frame"
+}, {
+"id": "VN500",
+"params": {
+"action": "Hide",
+"target": "AnimatedSprite2D"
+},
+"position": Vector2(940, 440),
+"type": "Visibility"
+}, {
+"id": "VN501",
+"params": {
+"action": "Show",
+"target": "AnimatedSprite2D"
+},
+"position": Vector2(940, 920),
+"type": "Visibility"
+}, {
+"id": "VN502",
+"params": {
+"action": "Play",
+"animation": "AnimatedSprite2D / jump_vfx",
+"wait_to_finish": true
+},
+"position": Vector2(1320, 920),
+"type": "Animation"
+}, {
+"id": "VN503",
+"params": {
+"action": "Hide",
+"target": "AnimatedSprite2D"
+},
+"position": Vector2(1740, 920),
+"type": "Visibility"
 }]
 connections = [{
 "from": "VN2",
@@ -104,5 +137,17 @@ connections = [{
 }, {
 "from": "VN0",
 "to": "VN62"
+}, {
+"from": "VN2",
+"to": "VN500"
+}, {
+"from": "VN5",
+"to": "VN501"
+}, {
+"from": "VN501",
+"to": "VN502"
+}, {
+"from": "VN502",
+"to": "VN503"
 }]
 scene_uid = "uid://be6148reujn8d"

@@ -6,7 +6,9 @@
 [ext_resource type="Resource" uid="uid://dxdvuvnlp5pjr" path="res://day/2_thursday/flamingo/elias/visuract_graphs/elias_game_over_menu_Restart.tres" id="3_in7da"]
 [ext_resource type="Texture2D" uid="uid://c4x2i333ky0b4" path="res://day/2_thursday/flamingo/elias/sprites/elias_background.png" id="4_um8vb"]
 [ext_resource type="Texture2D" uid="uid://otavisf8heoo" path="res://day/2_thursday/flamingo/elias/sprites/elias_restart_button.png" id="5_um8vb"]
+[ext_resource type="Texture2D" uid="uid://2j3od42153ym" path="res://day/2_thursday/flamingo/elias/sprites/elias_quit_button.png" id="7_b5cah"]
 [ext_resource type="Texture2D" uid="uid://drlr7du1scyac" path="res://day/2_thursday/flamingo/elias/sprites/elias_game_over_screen.png" id="7_f0nks"]
+[ext_resource type="Resource" uid="uid://dq3n0o8rgmtln" path="res://day/2_thursday/flamingo/elias/visuract_graphs/Quit.tres" id="7_gw4nq"]
 
 [node name="Elias_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -42,9 +44,21 @@ offset_left = 648.0
 offset_top = 573.0
 offset_right = 1284.0
 offset_bottom = 799.0
+theme = ExtResource("1_q5f7m")
 icon = ExtResource("5_um8vb")
 script = ExtResource("1_5ogkv")
 graph = ExtResource("3_in7da")
+
+[node name="Quit" type="Button" parent="." unique_id=991903950]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 813.0
+offset_right = 1315.0
+offset_bottom = 1054.0
+theme = ExtResource("1_q5f7m")
+icon = ExtResource("7_b5cah")
+script = ExtResource("1_5ogkv")
+graph = ExtResource("7_gw4nq")
 
 [node name="EliasGameOverScreen" type="Sprite2D" parent="." unique_id=858969227]
 position = Vector2(942, 305)
