@@ -121,10 +121,10 @@ func _animate_scale(button: Control, target: float, time: float = -1.0, swing: f
 # --- Buttons -----------------------------------------------------------------
 
 func _on_play_pressed():
-	get_tree().change_scene_to_file("res://malte/scenes/menus/level_select_menu.tscn")
+	get_tree().change_scene_to_file("uid://c87b5aws6ue7o")  # level_select_menu.tscn
 
 func _on_settings_pressed():
-	get_tree().change_scene_to_file("res://malte/scenes/menus/settings_menu.tscn")
+	get_tree().change_scene_to_file("uid://dk8h5n3o2ip86")  # settings_menu.tscn
 
 func _on_quit_pressed():
 	get_tree().quit()

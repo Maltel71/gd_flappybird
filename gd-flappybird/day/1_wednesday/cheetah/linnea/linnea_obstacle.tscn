@@ -20,15 +20,15 @@ script = ExtResource("1_kvti5")
 graph = ExtResource("2_xqkft")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
+position = Vector2(-5.501885, -703.7121)
 rotation = 3.1415927
-scale = Vector2(1.8534534, 1.8534534)
+scale = Vector2(1.2952051, 1.8812145)
 texture = ExtResource("3_6ro0h")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
+position = Vector2(24.365505, 455.21027)
 rotation = -3.1415927
-scale = Vector2(2.5021324, 2.5021327)
+scale = Vector2(1.636138, 2.5727298)
 texture = ExtResource("4_6ro0h")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]

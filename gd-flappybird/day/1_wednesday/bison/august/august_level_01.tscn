@@ -11,6 +11,7 @@
 [node name="August_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="AugustMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
+z_index = -20
 position = Vector2(960, 539)
 texture = ExtResource("1_wk107")
 

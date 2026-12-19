@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_xn1pc"]
 [ext_resource type="Resource" uid="uid://bnmvt22ftprj7" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_obstacle.tres" id="2_epuwq"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_scf3n"]
+[ext_resource type="Texture2D" uid="uid://sq8ljqld2f63" path="res://day/3_friday/jaguar/william_visuract_scenes/William fredag/william_hinder.png" id="3_03j03"]
 [ext_resource type="Resource" uid="uid://tts1u4rdsnfs" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_scorezone.tres" id="4_62jpu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -15,16 +15,19 @@ size = Vector2(36, 409)
 size = Vector2(229, 756)
 
 [node name="William_Obstacle" type="Area2D" unique_id=1233493269]
+z_index = -5
 script = ExtResource("1_xn1pc")
 graph = ExtResource("2_epuwq")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_scf3n")
+position = Vector2(-4.999995, -710)
+scale = Vector2(0.9830508, 1)
+texture = ExtResource("3_03j03")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
-texture = ExtResource("3_scf3n")
+position = Vector2(-14.5000105, 460.75)
+scale = Vector2(1.0480226, 1.0151515)
+texture = ExtResource("3_03j03")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)

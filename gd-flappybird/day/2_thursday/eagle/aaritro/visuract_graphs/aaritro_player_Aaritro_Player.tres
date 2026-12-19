@@ -70,9 +70,9 @@ nodes = [{
 }, {
 "id": "VN62",
 "params": {
-"down_angle": 90.0,
+"down_angle": 30.0,
 "mode": "Lean",
-"turn_speed": 50.0,
+"turn_speed": 40.0,
 "up_angle": -30.0
 },
 "position": Vector2(720, 60),

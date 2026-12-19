@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_3ymrj"]
 [ext_resource type="Resource" uid="uid://c1w1nns44dg03" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_obstacle.tres" id="2_8kyp0"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_wu7tt"]
+[ext_resource type="Texture2D" uid="uid://clwbqe1ic6cg7" path="res://day/3_friday/iguana/arvid_visuract_scenes/Arvid_hinder.png" id="3_dssps"]
 [ext_resource type="Resource" uid="uid://b73tto481geth" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_scorezone.tres" id="4_a7jst"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -19,12 +19,14 @@ script = ExtResource("1_3ymrj")
 graph = ExtResource("2_8kyp0")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_wu7tt")
+position = Vector2(14.75, -695)
+scale = Vector2(0.9213333, 1.0131578)
+texture = ExtResource("3_dssps")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
-texture = ExtResource("3_wu7tt")
+position = Vector2(-20.75, 456)
+scale = Vector2(0.8893333, 1.0289474)
+texture = ExtResource("3_dssps")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)

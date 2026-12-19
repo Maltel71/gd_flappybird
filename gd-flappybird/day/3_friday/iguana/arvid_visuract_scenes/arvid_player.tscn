@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_5sxmi"]
 [ext_resource type="Resource" uid="uid://bhr8e3rglfpoq" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_player_Arvid_Player.tres" id="2_05dqg"]
-[ext_resource type="Texture2D" uid="uid://cteae61065f6t" path="res://malte/sprites/malte_bird_01.png" id="3_eidsw"]
+[ext_resource type="Texture2D" uid="uid://8pm17sjb16c4" path="res://day/3_friday/iguana/arvid_visuract_scenes/arvid_spelare.png" id="3_iy5ma"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mlerw"]
 radius = 46.043457
@@ -12,7 +12,9 @@ script = ExtResource("1_5sxmi")
 graph = ExtResource("2_05dqg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=263435689]
-texture = ExtResource("3_eidsw")
+position = Vector2(-8.999999, -13.999999)
+scale = Vector2(0.39534882, 0.39534882)
+texture = ExtResource("3_iy5ma")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1705844630]
 position = Vector2(-6, -5)

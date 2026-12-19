@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b1b6dfbuihp25"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_lwhmx"]
+[ext_resource type="Texture2D" uid="uid://eqh6a1lh5d2t" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/Sprites/gabriel_bakgrund.png" id="1_erunp"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_gp60q"]
 [ext_resource type="Resource" uid="uid://b867x782u4dgv" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/visuract_graphs/gabriel_level_01_Spawner.tres" id="3_6ob5r"]
 [ext_resource type="PackedScene" uid="uid://mi22xxmno6hr" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/gabriel_ground.tscn" id="4_3li2t"]
@@ -11,8 +11,9 @@
 [node name="Gabriel_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="GabrielMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_lwhmx")
+position = Vector2(960, 540)
+texture = ExtResource("1_erunp")
+metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)

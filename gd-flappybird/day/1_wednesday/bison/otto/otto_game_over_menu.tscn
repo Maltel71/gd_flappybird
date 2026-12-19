@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://ch7clpcgcviiq"]
 
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_1ik64"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_5ayn6"]
 [ext_resource type="Resource" uid="uid://d0n2ugvl6me3a" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_game_over_menu_Otto_GameOver_Menu.tres" id="2_vvu51"]
 [ext_resource type="Resource" uid="uid://cl4xmm4d1qk5v" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_game_over_menu_Restart.tres" id="3_kdswj"]
+[ext_resource type="Texture2D" uid="uid://mg2smxso5a3g" path="res://day/1_wednesday/bison/otto/sprites/ottosun_bakgrund.png" id="4_tvq4e"]
 
 [node name="Otto_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -11,31 +13,37 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_1ik64")
 script = ExtResource("1_5ayn6")
 graph = ExtResource("2_vvu51")
 
+[node name="OttoMenuBg" type="Sprite2D" parent="." unique_id=1883611946]
+position = Vector2(959, 540.5)
+scale = Vector2(1, 1.0046297)
+texture = ExtResource("4_tvq4e")
+
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
-text = "game over"
+offset_left = 696.0
+offset_top = 79.0
+offset_right = 1102.0
+offset_bottom = 167.0
+text = "GAME OVER"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 370.0
-offset_right = 964.0
-offset_bottom = 393.0
+offset_left = 817.0
+offset_top = 277.0
+offset_right = 963.0
+offset_bottom = 365.0
 text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
-text = "Restart"
+offset_left = 1095.0
+offset_top = 467.0
+offset_right = 1333.0
+offset_bottom = 550.0
+text = "Restart?"
 script = ExtResource("1_5ayn6")
 graph = ExtResource("3_kdswj")

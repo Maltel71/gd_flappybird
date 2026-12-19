@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://gxkvmnfbwl55"]
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_lmw3b"]
+[ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_n0nim"]
 [ext_resource type="Resource" uid="uid://da5isjiadykse" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/visuract_graphs/gabriel_game_over_menu_Gabriel_GameOver_Menu.tres" id="2_h210c"]
 [ext_resource type="Resource" uid="uid://bk5vifod5p62h" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/visuract_graphs/gabriel_game_over_menu_Restart.tres" id="3_r61rv"]
 
@@ -11,15 +12,16 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_n0nim")
 script = ExtResource("1_lmw3b")
 graph = ExtResource("2_h210c")
 
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0
-offset_left = 924.0
-offset_top = 335.0
-offset_right = 1006.0
-offset_bottom = 358.0
+offset_left = 824.0
+offset_top = 255.0
+offset_right = 1149.0
+offset_bottom = 343.0
 text = "game over"
 
 [node name="Highscore_Label" type="Label" parent="." unique_id=644086953]
@@ -32,10 +34,10 @@ text = "9000"
 
 [node name="Restart" type="Button" parent="." unique_id=1422222847]
 layout_mode = 0
-offset_left = 943.0
-offset_top = 472.0
-offset_right = 951.0
-offset_bottom = 480.0
+offset_left = 890.0
+offset_top = 502.0
+offset_right = 1100.0
+offset_bottom = 585.0
 text = "Restart"
 script = ExtResource("1_lmw3b")
 graph = ExtResource("3_r61rv")

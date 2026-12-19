@@ -15,6 +15,7 @@ size = Vector2(36, 409)
 size = Vector2(229, 756)
 
 [node name="August_Obstacle" type="Area2D" unique_id=1233493269]
+z_index = -2
 script = ExtResource("1_ejqa0")
 graph = ExtResource("2_pwwkl")
 

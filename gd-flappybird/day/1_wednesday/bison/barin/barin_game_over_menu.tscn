@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_urhxa"]
 [ext_resource type="Resource" uid="uid://cpifh1m5axpyy" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_game_over_menu_Barin_GameOver_Menu.tres" id="2_ypyl0"]
 [ext_resource type="Resource" uid="uid://v0b01j3q0ihv" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_game_over_menu_Restart.tres" id="3_vn05c"]
+[ext_resource type="Texture2D" uid="uid://csxji2uxmodsf" path="res://day/1_wednesday/bison/barin/barin_bg.png" id="4_gq3n7"]
 
 [node name="Barin_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -15,6 +16,11 @@ grow_vertical = 2
 theme = ExtResource("1_ge58t")
 script = ExtResource("1_urhxa")
 graph = ExtResource("2_ypyl0")
+
+[node name="BarinBg" type="Sprite2D" parent="." unique_id=1437927363]
+position = Vector2(792, 249.99998)
+scale = Vector2(3.48, 3.48)
+texture = ExtResource("4_gq3n7")
 
 [node name="Header" type="Label" parent="." unique_id=1848836727]
 layout_mode = 0

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_5odid"]
 [ext_resource type="Resource" uid="uid://q63idcig2emo" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/visuract_graphs/gabriel_obstacle.tres" id="2_sf5hh"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_4ptqq"]
+[ext_resource type="Texture2D" uid="uid://m7ir4wgqb1jg" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/Sprites/gabriel_hinder.png" id="3_uthbb"]
 [ext_resource type="Resource" uid="uid://d4gs83jsn5w7m" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/visuract_graphs/gabriel_scorezone.tres" id="4_ewepb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -19,12 +19,15 @@ script = ExtResource("1_5odid")
 graph = ExtResource("2_sf5hh")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_4ptqq")
+position = Vector2(-29.5, -722.5)
+scale = Vector2(1.1915585, 1.2760645)
+texture = ExtResource("3_uthbb")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
-texture = ExtResource("3_4ptqq")
+position = Vector2(-82.000015, 537)
+rotation = -0.53498524
+scale = Vector2(1.8692137, 1.4218465)
+texture = ExtResource("3_uthbb")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)

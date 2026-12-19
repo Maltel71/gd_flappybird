@@ -3,10 +3,41 @@
 [ext_resource type="Script" uid="uid://cemghke3woa1t" path="res://malte/scripts/Misc_scripts/level_select_menu.gd" id="1_rbdel"]
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="2_1dtxf"]
 [ext_resource type="PackedScene" uid="uid://dr5cdmowrbli4" path="res://malte/scenes/malte_menus/level_button_control.tscn" id="2_x4bk0"]
-[ext_resource type="Texture2D" uid="uid://ck8lbussjj8n0" path="res://malte/sprites/start_message_sprite_01.png" id="2_y4ie2"]
-[ext_resource type="Texture2D" uid="uid://dktbb0r0rn5oq" path="res://malte/sprites/icon.svg" id="3_x4bk0"]
-[ext_resource type="Texture2D" uid="uid://cteae61065f6t" path="res://malte/sprites/malte_bird_01.png" id="4_tfai8"]
-[ext_resource type="Texture2D" uid="uid://c0hkrpmvsuyya" path="res://malte/sprites/malte_button_quit.png" id="6_tfai8"]
+[ext_resource type="Texture2D" uid="uid://b1g1b2fem366e" path="res://day/1_wednesday/anthelope/aaron/sprites/Aaron_spelare.png" id="3_7nrgp"]
+[ext_resource type="Texture2D" uid="uid://cmxws4k1i2ick" path="res://day/1_wednesday/anthelope/ella/sprites/ella_maggie.png" id="4_q4b6y"]
+[ext_resource type="Texture2D" uid="uid://bmtxhl7bwsi0j" path="res://day/1_wednesday/anthelope/idris/sprites/idris_spelare_01.png" id="5_rbed6"]
+[ext_resource type="Texture2D" uid="uid://bqiydkd6rofqf" path="res://day/1_wednesday/anthelope/jiyu/sprites/Jiyu_player.png" id="6_1u1ju"]
+[ext_resource type="Texture2D" uid="uid://3htry67yusc5" path="res://day/1_wednesday/anthelope/jun/sprites/Jun_PLAYER1.png" id="7_f68d8"]
+[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="7_iglgm"]
+[ext_resource type="Texture2D" uid="uid://brq4qowd5jisy" path="res://day/1_wednesday/bison/august/sprites/august_player.png" id="8_eukf5"]
+[ext_resource type="Texture2D" uid="uid://cp0m07ioowwpb" path="res://day/1_wednesday/bison/barin/Barin_köttbulle.png" id="9_waahe"]
+[ext_resource type="Texture2D" uid="uid://ctyfxtgcqn1xt" path="res://day/1_wednesday/bison/otto/sprites/ottosun_spelare.png" id="11_uxetf"]
+[ext_resource type="Texture2D" uid="uid://it3qj8odgn1a" path="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_player.png" id="12_fwhqa"]
+[ext_resource type="Texture2D" uid="uid://bk1lijy5htrr6" path="res://day/1_wednesday/cheetah/ditte/sprites/flame carecter/f2 mittel down.png" id="13_a13cb"]
+[ext_resource type="Texture2D" uid="uid://b1673ovacrhqq" path="res://day/1_wednesday/cheetah/linnea/sprites/Linnea_char.png" id="14_8jle6"]
+[ext_resource type="Texture2D" uid="uid://c34uuj33x4dfi" path="res://day/1_wednesday/cheetah/samuel/sprites/samuel_cha_spr_02.png" id="15_o07lx"]
+[ext_resource type="Texture2D" uid="uid://0c0gibot6u0q" path="res://day/2_thursday/eagle/aaritro/aaritro_player.png" id="16_dj2n7"]
+[ext_resource type="Texture2D" uid="uid://b3fh7ohm6duad" path="res://day/2_thursday/eagle/theo/sprites/theo_spelare.png" id="17_3jiv4"]
+[ext_resource type="Texture2D" uid="uid://b88me7xuua1cp" path="res://day/2_thursday/flamingo/aarish/sprites/aarish_spelare_02.png" id="18_uxetf"]
+[ext_resource type="Texture2D" uid="uid://2gsufn2xoyat" path="res://day/2_thursday/eagle/william/sprites/william_dion.png" id="18_xxbo3"]
+[ext_resource type="Texture2D" uid="uid://vktk1kfbvy1r" path="res://day/2_thursday/flamingo/elias/sprites/elias_player.png" id="19_fwhqa"]
+[ext_resource type="Texture2D" uid="uid://8x46o2p84jup" path="res://day/2_thursday/flamingo/ellis/sprites/ellis_spelare.png" id="20_a13cb"]
+[ext_resource type="Texture2D" uid="uid://cp1nqvc7kvlyy" path="res://day/2_thursday/flamingo/milo/sprites/player_flappybird_03.png" id="21_8jle6"]
+[ext_resource type="Texture2D" uid="uid://c5p1ihuegn3tr" path="res://day/2_thursday/grizzly/austin/sprites/rocket sprite austin.png" id="22_o07lx"]
+[ext_resource type="Texture2D" uid="uid://b03jhu8x0dr81" path="res://day/2_thursday/grizzly/emil/sprites/emil_sword.png" id="23_dj2n7"]
+[ext_resource type="Texture2D" uid="uid://df8ixxi6cdcnx" path="res://day/2_thursday/grizzly/kajsa/sprites/kajsa_potatis.png" id="24_h8uv7"]
+[ext_resource type="Texture2D" uid="uid://bbh5gp6pqx8b5" path="res://day/2_thursday/grizzly/zuz/sprites/zuzu_the_dumbass_Ted.png" id="25_8kypb"]
+[ext_resource type="Texture2D" uid="uid://8pm17sjb16c4" path="res://day/3_friday/iguana/arvid_visuract_scenes/arvid_spelare.png" id="26_ohhra"]
+[ext_resource type="Texture2D" uid="uid://bv8071k8mqntk" path="res://day/3_friday/iguana/axel_visuract_scenes/axel_spelare.png" id="27_yxnlb"]
+[ext_resource type="Texture2D" uid="uid://b8x5mwufi0sm4" path="res://day/3_friday/iguana/isak_visuract_scenes/isak_spelare.png" id="28_1jjvj"]
+[ext_resource type="Texture2D" uid="uid://dl6mu3lpp2owf" path="res://day/3_friday/jaguar/agnes_visuract_scenes/sprites/agnes-SPELARE V2.png" id="29_b3wiv"]
+[ext_resource type="Texture2D" uid="uid://bko5y1a3j0gaw" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/Isabelle/isabelle_spelare.png" id="30_qlydu"]
+[ext_resource type="Texture2D" uid="uid://fp1j18p18j1h" path="res://day/3_friday/jaguar/william_visuract_scenes/William fredag/william_spelare.png" id="31_hlbba"]
+[ext_resource type="Texture2D" uid="uid://b4xwnvrjmcytw" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/Sprites/eduard_spelare.png" id="32_xugrw"]
+[ext_resource type="Texture2D" uid="uid://c48e2byy8oqwo" path="res://day/3_friday/kangaroo/gabriel_visuract_scenes/Sprites/gabriel_spelare.png" id="33_am076"]
+[ext_resource type="Texture2D" uid="uid://52m256tiy47m" path="res://day/3_friday/kangaroo/grant_visuract_scenes/sprites/grant_spelare.png" id="34_b0gyu"]
+[ext_resource type="Texture2D" uid="uid://g3pbq3brgt6n" path="res://day/3_friday/kangaroo/oscar_visuract_scenes/oscar_spelare.png" id="35_lsj86"]
+[ext_resource type="Texture2D" uid="uid://bou30x8eosaxp" path="res://day/3_friday/kangaroo/thror_visuract_scenes/thor_spelare.png" id="36_8kypb"]
 
 [node name="LevelSelect_Menu" type="Control" unique_id=741347091]
 layout_mode = 3
@@ -17,38 +48,61 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_rbdel")
 level_button_scene = ExtResource("2_x4bk0")
-level_scenes = Array[String](["uid://bx4n6k7ya7g4y", "uid://bx4n6k7ya7g4y", "uid://bx4n6k7ya7g4y", "uid://bx4n6k7ya7g4y", "uid://bx4n6k7ya7g4y", "", "", "", "", ""])
-level_names = Array[String](["Malte", "Imgur", "Algor", "Urglar", "Ille", "Pirre", "Puff", "Pingel", "Pingl", "Plafr"])
-level_thumbnails = Array[Texture2D]([ExtResource("2_y4ie2"), ExtResource("3_x4bk0"), ExtResource("4_tfai8"), ExtResource("2_y4ie2"), ExtResource("4_tfai8"), ExtResource("3_x4bk0"), ExtResource("4_tfai8"), ExtResource("6_tfai8"), ExtResource("2_y4ie2"), ExtResource("2_y4ie2")])
+level_scenes = Array[String](["uid://cjvx6ae83puv5", "uid://pmqn8k8tq2tv", "uid://dcclu5coetccq", "uid://dppi8qyhsnlbp", "uid://c7jerrxtpidjv", "uid://gst5tx1oow1k", "uid://dfemduhwv3ow8", "uid://cbcw4dl5146o4", "uid://c2u1xxlfnx3xy", "uid://dh7knarg85glq", "uid://cjyrw8odsy7rx", "uid://beb1oj7woh6v0", "uid://crk4udm4l10hy", "uid://cnpybcud1df4c", "uid://bcsm608hfvt4r", "uid://bb4rtkc6e8mhs", "uid://b8envytyo8t24", "uid://cgg2lvx6w43ho", "uid://dp1624125ktp7", "uid://ccmhwypentlj5", "uid://bhuffkburadwm", "uid://dknm1dugda01g", "uid://c6ebq47vk5npd", "uid://dp0qolwale5pf", "uid://dwtxmeg4a6aur", "uid://bj6iutesd6h40", "uid://bjswrpnsu71pq", "uid://sfws22kohpbu", "uid://q7yobo3357xh", "uid://wdgmsdbj51yc", "uid://d0qvo6ud43nuc", "uid://b1b6dfbuihp25", "uid://dqnyeo4ehpx84", "uid://18iudh1nmuop", "uid://b1xhqbojc87ep"])
+level_names = Array[String](["", ""])
+level_thumbnails = Array[Texture2D]([ExtResource("3_7nrgp"), ExtResource("4_q4b6y"), ExtResource("5_rbed6"), ExtResource("6_1u1ju"), ExtResource("7_f68d8"), ExtResource("8_eukf5"), ExtResource("9_waahe"), ExtResource("11_uxetf"), ExtResource("12_fwhqa"), ExtResource("13_a13cb"), ExtResource("14_8jle6"), ExtResource("15_o07lx"), ExtResource("16_dj2n7"), ExtResource("17_3jiv4"), ExtResource("18_xxbo3"), ExtResource("18_uxetf"), ExtResource("19_fwhqa"), ExtResource("20_a13cb"), ExtResource("21_8jle6"), ExtResource("22_o07lx"), ExtResource("23_dj2n7"), null, ExtResource("24_h8uv7"), ExtResource("25_8kypb"), ExtResource("26_ohhra"), ExtResource("27_yxnlb"), ExtResource("28_1jjvj"), ExtResource("29_b3wiv"), ExtResource("30_qlydu"), ExtResource("31_hlbba"), ExtResource("32_xugrw"), ExtResource("33_am076"), ExtResource("34_b0gyu"), ExtResource("35_lsj86"), ExtResource("36_8kypb")])
 
-[node name="Panel" type="Panel" parent="." unique_id=1351670420]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2126987924]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("7_iglgm")
+
+[node name="Panel" type="Control" parent="." unique_id=1761965388]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -635.0
-offset_top = -489.5
-offset_right = 635.0
-offset_bottom = 489.5
+offset_left = -645.0
+offset_top = -516.0
+offset_right = 918.0
+offset_bottom = 504.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=230023267]
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel" unique_id=1613926369]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -588.0
-offset_top = -449.0
-offset_right = 591.0
-offset_bottom = 463.0
+offset_left = -740.0
+offset_top = -394.0
+offset_right = 740.0
+offset_bottom = 394.0
 grow_horizontal = 2
 grow_vertical = 2
-columns = 5
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel/ScrollContainer" unique_id=1578085367]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="GridContainer" type="GridContainer" parent="Panel/ScrollContainer/MarginContainer" unique_id=230023267]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 7
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=527216487]
 layout_mode = 1
@@ -57,16 +111,20 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -844.0
-offset_top = -470.0
-offset_right = -753.0
-offset_bottom = -430.0
+offset_left = -894.0
+offset_top = -465.0
+offset_right = -635.0
+offset_bottom = -382.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="MainMenuButton" type="Button" parent="VBoxContainer" unique_id=24649754]
 layout_mode = 2
 theme = ExtResource("2_1dtxf")
-text = "MainMenu"
+theme_override_colors/font_color = Color(0.13725491, 0.13725491, 0.13725491, 1)
+theme_override_colors/font_outline_color = Color(0.13725491, 0.13725491, 0.13725491, 1)
+theme_override_constants/outline_size = 9
+text = "<--Back   "
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=380305329]
+volume_db = -15.0

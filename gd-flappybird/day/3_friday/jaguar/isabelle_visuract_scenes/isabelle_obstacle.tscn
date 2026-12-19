@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_n07gx"]
 [ext_resource type="Resource" uid="uid://cgl6dp6b6yq58" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_obstacle.tres" id="2_aj3nw"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_1j746"]
+[ext_resource type="Texture2D" uid="uid://5c1t42ocy3dw" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/Isabelle/isabelle_hinder.png" id="3_sk8gd"]
 [ext_resource type="Resource" uid="uid://dix1t4n87dx4q" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_scorezone.tres" id="4_v3025"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -15,16 +15,19 @@ size = Vector2(36, 409)
 size = Vector2(229, 756)
 
 [node name="Isabelle_Obstacle" type="Area2D" unique_id=1233493269]
+z_index = -5
 script = ExtResource("1_n07gx")
 graph = ExtResource("2_aj3nw")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_1j746")
+position = Vector2(-15.000019, -709)
+scale = Vector2(0.9635417, 1.0755209)
+texture = ExtResource("3_sk8gd")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
-texture = ExtResource("3_1j746")
+position = Vector2(-16.999989, 456.99997)
+scale = Vector2(0.9479167, 1.0989583)
+texture = ExtResource("3_sk8gd")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)

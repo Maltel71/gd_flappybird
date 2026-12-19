@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_rvlib"]
 [ext_resource type="Resource" uid="uid://dnno63mq4pffn" path="res://day/3_friday/kangaroo/oscar_visuract_scenes/visuract_graphs/oscar_obstacle.tres" id="2_j4r2k"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_2b2es"]
+[ext_resource type="Texture2D" uid="uid://brisy3f6hq57k" path="res://day/3_friday/kangaroo/oscar_visuract_scenes/oscar_hinder.png" id="3_0n062"]
 [ext_resource type="Resource" uid="uid://cskga6e8svyfs" path="res://day/3_friday/kangaroo/oscar_visuract_scenes/visuract_graphs/oscar_scorezone.tres" id="4_ygkeu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -19,19 +19,24 @@ script = ExtResource("1_rvlib")
 graph = ExtResource("2_j4r2k")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_2b2es")
+position = Vector2(-30, -679.3467)
+rotation = -3.1415927
+scale = Vector2(1, 1.091914)
+texture = ExtResource("3_0n062")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
-texture = ExtResource("3_2b2es")
+position = Vector2(0, 426.75)
+scale = Vector2(1, 1.1206896)
+texture = ExtResource("3_0n062")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)
+scale = Vector2(0.3200006, 1)
 shape = SubResource("RectangleShape2D_mlerw")
 
 [node name="Bottom_Collider" type="CollisionShape2D" parent="." unique_id=726029601]
 position = Vector2(-6.5, 465)
+scale = Vector2(0.3200006, 1)
 shape = SubResource("RectangleShape2D_mlerw")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=1030676976]
@@ -47,10 +52,12 @@ debug_color = Color(0.7223907, 0.4787647, 0, 0.41960785)
 
 [node name="Top" type="CollisionShape2D" parent="StaticBody2D" unique_id=58241554]
 position = Vector2(-10.5, -715)
+scale = Vector2(0.3200006, 1)
 shape = SubResource("RectangleShape2D_vwf7g")
 debug_color = Color(0.9828394, 0, 0.36279765, 0.41960785)
 
 [node name="Bottom" type="CollisionShape2D" parent="StaticBody2D" unique_id=777526969]
 position = Vector2(-3, 465)
+scale = Vector2(0.3200006, 1)
 shape = SubResource("RectangleShape2D_vwf7g")
 debug_color = Color(0.9828394, 0, 0.36279765, 0.41960785)

@@ -49,20 +49,6 @@ nodes = [{
 "position": Vector2(880, 460),
 "type": "Remember"
 }, {
-"id": "VN138",
-"params": {
-"seconds": 0.5
-},
-"position": Vector2(1240, 460),
-"type": "Wait"
-}, {
-"id": "VN139",
-"params": {
-"scene": "uid://dbrbgcpuyugke"
-},
-"position": Vector2(1600, 460),
-"type": "Change Scene"
-}, {
 "id": "VN136",
 "params": {
 "listen_for": "dead"
@@ -196,6 +182,20 @@ nodes = [{
 },
 "position": Vector2(900, 1700),
 "type": "Visibility"
+}, {
+"id": "VN139",
+"params": {
+"scene": "uid://dbc8snx67vx73"
+},
+"position": Vector2(1640, 540),
+"type": "Change Scene"
+}, {
+"id": "VN138",
+"params": {
+"seconds": 0.5
+},
+"position": Vector2(1280, 540),
+"type": "Wait"
 }]
 connections = [{
 "from": "VN132",

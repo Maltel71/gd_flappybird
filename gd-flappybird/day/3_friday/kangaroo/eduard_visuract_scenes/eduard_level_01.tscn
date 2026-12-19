@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d0qvo6ud43nuc"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_5pbku"]
+[ext_resource type="Texture2D" uid="uid://bu8kmphik3g4c" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/Sprites/eduard_bakgrund.png" id="1_hr8r0"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_ow3lp"]
 [ext_resource type="Resource" uid="uid://dudqfrnocwulp" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_level_01_Spawner.tres" id="3_rq0ke"]
 [ext_resource type="PackedScene" uid="uid://cayochqep83hv" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/eduard_ground.tscn" id="4_lswgi"]
@@ -11,8 +11,9 @@
 [node name="Eduard_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="EduardMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_5pbku")
+position = Vector2(960, 540)
+texture = ExtResource("1_hr8r0")
+metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)

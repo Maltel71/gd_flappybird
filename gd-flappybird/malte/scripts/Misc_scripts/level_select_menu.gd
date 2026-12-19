@@ -1,4 +1,5 @@
 # level_select_menu.gd
+@tool
 extends Control
 
 ## Level select that builds its own buttons from the lists below.
@@ -13,34 +14,89 @@ extends Control
 ## Expected scene tree (node names are case-sensitive):
 ##   LevelSelectMenu      (Control, this script)
 ##   ├── Panel
-##   │   └── GridContainer
+##   │   └── ScrollContainer
+##   │       └── MarginContainer
+##   │           └── GridContainer
 ##   ├── VBoxContainer
 ##   │   └── MainMenuButton
 ##   └── AudioStreamPlayer
 
 ## The panel scene instantiated once per level. Root should use level_button.gd.
-@export var level_button_scene: PackedScene
+@export var level_button_scene: PackedScene:
+	set(value):
+		level_button_scene = value
+		_queue_editor_preview()
 
-@export_file("*.tscn") var level_scenes: Array[String] = []
-@export var level_names: Array[String] = []
+@export_file("*.tscn") var level_scenes: Array[String] = []:
+	set(value):
+		level_scenes = value
+		_queue_editor_preview()
+
+@export var level_names: Array[String] = []:
+	set(value):
+		level_names = value
+		_queue_editor_preview()
 
 ## One thumbnail per level, in the same order as `level_scenes`.
-@export var level_thumbnails: Array[Texture2D] = []
+@export var level_thumbnails: Array[Texture2D] = []:
+	set(value):
+		level_thumbnails = value
+		_queue_editor_preview()
 
 @export_group("Grid Layout")
 
 ## How many panels per row. 0 leaves the GridContainer's own setting alone.
-@export_range(0, 8) var grid_columns: int = 3
+@export_range(1, 8) var grid_columns: int = 7:
+	set(value):
+		grid_columns = value
+		_queue_editor_preview()
 
 ## Stretch the GridContainer to fill the Panel (minus Grid Margin).
 ## Turn off if you want to position the GridContainer by hand.
-@export var fit_grid_to_panel: bool = true
+## How many rows fit before you have to scroll. Buttons shrink to fit
+## Grid Columns across and this many rows down, keeping their shape.
+@export_range(1, 8) var visible_rows: int = 5:
+	set(value):
+		visible_rows = value
+		_queue_editor_preview()
+
+## Height divided by width of one level button (the panel art is 360 x 260).
+@export_range(0.3, 2.0, 0.01) var button_aspect: float = 0.72:
+	set(value):
+		button_aspect = value
+		_queue_editor_preview()
+
+## Width of the scroll bar on the right, in pixels.
+@export var scrollbar_width: int = 16:
+	set(value):
+		scrollbar_width = value
+		_queue_editor_preview()
+
+## Extra room around the buttons inside the scroll area, so the hover
+## grow + tilt isn't cut off at the edges.
+@export var hover_padding: int = 16:
+	set(value):
+		hover_padding = value
+		_queue_editor_preview()
+
+## Size and place the scroll area inside the Panel automatically.
+## Turn off if you want to position the ScrollContainer by hand.
+@export var fit_grid_to_panel: bool = true:
+	set(value):
+		fit_grid_to_panel = value
+		_queue_editor_preview()
 
 ## Empty space between the Panel edge and the level buttons, in pixels.
-@export var grid_margin: int = 40
+@export var grid_margin: int = 40:
+	set(value):
+		grid_margin = value
+		_queue_editor_preview()
 
 ## Gap between level buttons, in pixels.
-@export var grid_spacing: int = 24
+@export var grid_spacing: int = 24:
+	set(value):
+		grid_spacing = value
+		_queue_editor_preview()
 
 @export_group("")
 
@@ -51,16 +107,31 @@ extends Control
 ## Leave empty to use the default Master bus.
 @export var sfx_bus: String = "sfx"
 
-@export_file("*.tscn") var main_menu_scene: String = "res://malte/scenes/menus/start_menu.tscn"
+@export_file("*.tscn") var main_menu_scene: String = "uid://1tgo7xcytvyx"  # start_menu.tscn
 
 var _first_entry: Control = null
+var _preview_queued: bool = false
 
 @onready var main_menu_button: Button = $VBoxContainer/MainMenuButton
-@onready var grid_container: GridContainer = $Panel/GridContainer
+@onready var panel: Control = $Panel
+@onready var scroll_container: ScrollContainer = $Panel/ScrollContainer
+@onready var grid_padding: MarginContainer = $Panel/ScrollContainer/MarginContainer
+@onready var grid_container: GridContainer = $Panel/ScrollContainer/MarginContainer/GridContainer
+
+var _cell_size: Vector2 = Vector2(360, 260)
 @onready var audio_player: AudioStreamPlayer = $AudioStreamPlayer
 
 
 func _ready() -> void:
+	# In the editor: just draw the buttons so you can see the layout.
+	# The preview panels have no owner, so they are never saved into the scene.
+	if not panel.resized.is_connected(_on_panel_resized):
+		panel.resized.connect(_on_panel_resized)
+
+	if Engine.is_editor_hint():
+		_build_level_buttons()
+		return
+
 	process_mode = Node.PROCESS_MODE_ALWAYS
 
 	_setup_audio()
@@ -69,6 +140,20 @@ func _ready() -> void:
 	main_menu_button.mouse_entered.connect(_on_button_hover)
 
 	_build_level_buttons()
+
+
+## Rebuilds the editor preview (once per frame at most) when a setting changes.
+func _queue_editor_preview() -> void:
+	if not Engine.is_editor_hint() or not is_node_ready() or _preview_queued:
+		return
+	_preview_queued = true
+	_rebuild_editor_preview.call_deferred()
+
+
+func _rebuild_editor_preview() -> void:
+	_preview_queued = false
+	if is_inside_tree():
+		_build_level_buttons()
 
 
 func _setup_audio() -> void:
@@ -85,6 +170,7 @@ func _setup_audio() -> void:
 func _build_level_buttons() -> void:
 	# Clear anything placed in the grid by hand, so the list is the only source of truth.
 	for child in grid_container.get_children():
+		grid_container.remove_child(child)
 		child.queue_free()
 
 	_layout_grid()
@@ -95,10 +181,11 @@ func _build_level_buttons() -> void:
 		var path: String = level_scenes[i]
 		var is_valid: bool = path != "" and ResourceLoader.exists(path)
 
-		if not is_valid:
+		if not is_valid and not Engine.is_editor_hint():
 			push_warning("Level select: scene not found at '%s' (index %d)." % [path, i])
 
 		var entry: Control = _make_entry(i, path, is_valid)
+		_apply_cell_size(entry)
 		grid_container.add_child(entry)
 
 		if first_entry == null and is_valid:
@@ -110,7 +197,7 @@ func _build_level_buttons() -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if _first_entry == null:
+	if Engine.is_editor_hint() or _first_entry == null:
 		return
 	if get_viewport().gui_get_focus_owner() != null:
 		return  # something already has focus; normal navigation takes over
@@ -130,19 +217,68 @@ func _unhandled_input(event: InputEvent) -> void:
 	get_viewport().set_input_as_handled()
 
 
+func _on_panel_resized() -> void:
+	_layout_grid()
+	for child in grid_container.get_children():
+		_apply_cell_size(child)
+
+
 func _layout_grid() -> void:
-	if grid_columns > 0:
-		grid_container.columns = grid_columns
-
-	if fit_grid_to_panel:
-		grid_container.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-		grid_container.offset_left = grid_margin
-		grid_container.offset_top = grid_margin
-		grid_container.offset_right = -grid_margin
-		grid_container.offset_bottom = -grid_margin
-
+	grid_container.columns = grid_columns
 	grid_container.add_theme_constant_override("h_separation", grid_spacing)
 	grid_container.add_theme_constant_override("v_separation", grid_spacing)
+	grid_container.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+
+	for side in ["margin_left", "margin_top", "margin_right", "margin_bottom"]:
+		grid_padding.add_theme_constant_override(side, hover_padding)
+	grid_padding.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+
+	scroll_container.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll_container.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_SHOW_ALWAYS
+	scroll_container.follow_focus = true  # arrow keys / controller scroll to the selected level
+	scroll_container.get_v_scroll_bar().custom_minimum_size.x = scrollbar_width
+
+	# Biggest button size that fits Grid Columns across and Visible Rows down.
+	var cols: int = grid_columns
+	var rows: int = visible_rows
+	var room: Vector2 = panel.size - Vector2.ONE * (grid_margin * 2 + hover_padding * 2)
+	room.x -= scrollbar_width
+	var cell_w: float = (room.x - grid_spacing * (cols - 1)) / cols
+	var cell_h: float = (room.y - grid_spacing * (rows - 1)) / rows
+	if cell_w * button_aspect <= cell_h:
+		cell_h = cell_w * button_aspect
+	else:
+		cell_w = cell_h / button_aspect
+	_cell_size = Vector2(maxf(floorf(cell_w), 40.0), maxf(floorf(cell_h), 30.0))
+
+	if not fit_grid_to_panel:
+		return
+
+	# Scroll area exactly Visible Rows tall, centred in the Panel.
+	var area := Vector2(
+		_cell_size.x * cols + grid_spacing * (cols - 1) + hover_padding * 2 + scrollbar_width,
+		_cell_size.y * rows + grid_spacing * (rows - 1) + hover_padding * 2)
+	scroll_container.set_anchors_preset(Control.PRESET_CENTER)
+	scroll_container.offset_left = -floorf(area.x / 2.0)
+	scroll_container.offset_right = ceilf(area.x / 2.0)
+	scroll_container.offset_top = -floorf(area.y / 2.0)
+	scroll_container.offset_bottom = ceilf(area.y / 2.0)
+
+
+## Shrinks one level button (and its text) to the current cell size.
+func _apply_cell_size(entry: Control) -> void:
+	var k: float = _cell_size.x / 360.0  # 360 = the button's original width
+	if entry.get("panel_min_size") != null:
+		_set_if_present(entry, "expand_to_fill", false)
+		_set_if_present(entry, "thumbnail_margin", int(round(20 * k)))
+		_set_if_present(entry, "title_height", int(round(56 * k)))
+		_set_if_present(entry, "title_font_size", maxi(12, int(round(36 * k))))
+		_set_if_present(entry, "title_outline_size", maxi(2, int(round(8 * k))))
+		_set_if_present(entry, "panel_min_size", _cell_size)
+	else:
+		entry.custom_minimum_size = _cell_size
+		entry.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+		entry.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 
 
 func _make_entry(index: int, path: String, is_valid: bool) -> Control:
@@ -159,6 +295,9 @@ func _make_entry(index: int, path: String, is_valid: bool) -> Control:
 	_set_if_present(panel, "title", _label_for(index, path))
 	_set_if_present(panel, "thumbnail", _thumbnail_for(index))
 	_set_if_present(panel, "disabled", not is_valid)
+
+	if Engine.is_editor_hint():
+		return panel  # preview only: no clicks or sounds in the editor
 
 	if not is_valid:
 		if panel.has_method("set_tooltip"):
@@ -189,6 +328,8 @@ func _make_plain_button(index: int, path: String, is_valid: bool) -> Button:
 	if not is_valid:
 		btn.disabled = true
 		btn.tooltip_text = "Missing scene: %s" % path
+	elif Engine.is_editor_hint():
+		pass  # preview only: no clicks or sounds in the editor
 	else:
 		btn.pressed.connect(_on_level_pressed.bind(path))
 		btn.mouse_entered.connect(_on_button_hover)
@@ -203,12 +344,12 @@ func _set_if_present(node: Node, property: String, value: Variant) -> void:
 			return
 
 
-func _label_for(index: int, path: String) -> String:
-	if index < level_names.size() and level_names[index] != "":
+## The button title is exactly what you typed in Level Names.
+## Left empty (or no entry), the button simply has no title.
+func _label_for(index: int, _path: String) -> String:
+	if index < level_names.size():
 		return level_names[index]
-	if path == "":
-		return "Level %d" % (index + 1)
-	return path.get_file().get_basename()
+	return ""
 
 
 func _thumbnail_for(index: int) -> Texture2D:
@@ -223,11 +364,22 @@ func _on_level_pressed(path: String) -> void:
 	get_tree().change_scene_to_file(path)
 
 
+const START_MENU_UID := "uid://1tgo7xcytvyx"
+const START_MENU_PATH := "res://malte/scenes/malte_menus/start_menu.tscn"
+
+
 func _on_main_menu_pressed() -> void:
-	if main_menu_scene == "" or not ResourceLoader.exists(main_menu_scene):
-		push_error("Main menu scene path is not set or does not exist.")
-		return
-	get_tree().change_scene_to_file(main_menu_scene)
+	# Try the Inspector value first, then fall back to the known start menu,
+	# so an old or wrong path in the Inspector can't break the Back button.
+	for candidate in [main_menu_scene, START_MENU_UID, START_MENU_PATH]:
+		if candidate != "" and ResourceLoader.exists(candidate):
+			if candidate != main_menu_scene:
+				push_warning("Main Menu Scene '%s' not found, using %s instead." % [main_menu_scene, candidate])
+			var err := get_tree().change_scene_to_file(candidate)
+			if err == OK:
+				return
+			push_error("Could not open '%s' (error %d)." % [candidate, err])
+	push_error("Back button: could not find the start menu scene. Main Menu Scene is '%s'." % main_menu_scene)
 
 
 func _on_button_hover() -> void:

@@ -46,4 +46,5 @@ texture = ExtResource("7_tanyn")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=169917951]
 stream = ExtResource("8_2468n")
+volume_db = -15.0
 autoplay = true

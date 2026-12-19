@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wdgmsdbj51yc"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_kmocc"]
+[ext_resource type="Texture2D" uid="uid://b5whh0snnd60x" path="res://day/3_friday/jaguar/william_visuract_scenes/William fredag/william_Bakgrund.png" id="1_sgm8w"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_nt7qv"]
 [ext_resource type="Resource" uid="uid://bhktr8oicu6ou" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_level_01_Spawner.tres" id="3_ynrjv"]
 [ext_resource type="PackedScene" uid="uid://frwu3km8bwa1" path="res://day/3_friday/jaguar/william_visuract_scenes/william_ground.tscn" id="4_d8eo5"]
@@ -11,8 +11,10 @@
 [node name="William_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="WilliamMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_kmocc")
+z_index = -30
+position = Vector2(960, 540)
+texture = ExtResource("1_sgm8w")
+metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)

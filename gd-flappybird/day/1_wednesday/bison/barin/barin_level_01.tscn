@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://cwvouxyt0cspl" path="res://day/1_wednesday/bison/barin/barin_player.tscn" id="5_gw6wc"]
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="6_en8lk"]
 [ext_resource type="Texture2D" uid="uid://dixy7cklx5dh3" path="res://malte/sprites/malte_startscreen_panel.png" id="7_hd1iq"]
+[ext_resource type="AudioStream" uid="uid://de3diy668e8p3" path="res://day/1_wednesday/anthelope/jun/malte_chillflutev2.wav" id="8_grsoh"]
 
 [node name="Barin_Level_01" type="Node2D" unique_id=1636437843]
 
@@ -40,3 +41,7 @@ text = "0"
 [node name="BarinStartscreenPanel" type="Sprite2D" parent="." unique_id=1866711377]
 position = Vector2(1096, 477)
 texture = ExtResource("7_hd1iq")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1775563379]
+stream = ExtResource("8_grsoh")
+autoplay = true

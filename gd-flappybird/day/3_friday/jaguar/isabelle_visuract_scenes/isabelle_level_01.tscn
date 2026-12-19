@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://q7yobo3357xh"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_sm14n"]
+[ext_resource type="Texture2D" uid="uid://jkbb5h5hh3qm" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/Isabelle/isabelle_bg.png" id="1_10qlv"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_0r41r"]
 [ext_resource type="Resource" uid="uid://b84upmj2t6fu6" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_level_01_Spawner.tres" id="3_1kusa"]
 [ext_resource type="PackedScene" uid="uid://dxfb1svudyu3p" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/isabelle_ground.tscn" id="4_ob6ow"]
@@ -11,8 +11,10 @@
 [node name="Isabelle_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="IsabelleMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_sm14n")
+z_index = -30
+position = Vector2(960, 540)
+texture = ExtResource("1_10qlv")
+metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)

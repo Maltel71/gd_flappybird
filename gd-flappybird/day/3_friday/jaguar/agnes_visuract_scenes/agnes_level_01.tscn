@@ -1,18 +1,21 @@
 [gd_scene format=3 uid="uid://sfws22kohpbu"]
 
-[ext_resource type="Texture2D" uid="uid://fqg3vmk7ulgv" path="res://malte/sprites/malte_menu_bg.png" id="1_4dwni"]
+[ext_resource type="Texture2D" uid="uid://c1vic5m7andj3" path="res://day/3_friday/jaguar/agnes_visuract_scenes/sprites/agnes_bg.png" id="1_siywf"]
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="2_bmftc"]
 [ext_resource type="Resource" uid="uid://wcoxbnqxukfh" path="res://day/3_friday/jaguar/agnes_visuract_scenes/visuract_graphs/agnes_level_01_Spawner.tres" id="3_1qilf"]
 [ext_resource type="PackedScene" uid="uid://p8257mdx17ty" path="res://day/3_friday/jaguar/agnes_visuract_scenes/agnes_ground.tscn" id="4_hahy2"]
 [ext_resource type="PackedScene" uid="uid://c5rgggsra6ux6" path="res://day/3_friday/jaguar/agnes_visuract_scenes/agnes_player.tscn" id="5_nwahk"]
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="6_hun05"]
 [ext_resource type="Texture2D" uid="uid://dixy7cklx5dh3" path="res://malte/sprites/malte_startscreen_panel.png" id="7_b5eps"]
+[ext_resource type="Texture2D" uid="uid://cl3bumfubctah" path="res://day/3_friday/jaguar/agnes_visuract_scenes/sprites/agnes_tr#U00e4d.png" id="8_7kdqj"]
 
 [node name="Agnes_Level_01" type="Node2D" unique_id=1636437843]
 
 [node name="AgnesMenuBg" type="Sprite2D" parent="." unique_id=1981495044]
-position = Vector2(959, 464)
-texture = ExtResource("1_4dwni")
+z_index = -11
+position = Vector2(960, 540)
+texture = ExtResource("1_siywf")
+metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=186897859]
 position = Vector2(960, 540)
@@ -40,3 +43,8 @@ text = "0"
 [node name="AgnesStartscreenPanel" type="Sprite2D" parent="." unique_id=1866711377]
 position = Vector2(1096, 477)
 texture = ExtResource("7_b5eps")
+
+[node name="AgnesTr#u00e4d" type="Sprite2D" parent="." unique_id=1628083651]
+z_index = -5
+position = Vector2(1067, 578)
+texture = ExtResource("8_7kdqj")

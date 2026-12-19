@@ -5,6 +5,13 @@
 [resource]
 script = ExtResource("1_jjyjw")
 nodes = [{
+"id": "VN201",
+"params": {
+"scene": "uid://q7yobo3357xh"
+},
+"position": Vector2(1460, 1220),
+"type": "Change Scene"
+}, {
 "id": "VN200",
 "params": {
 "change_colors": false,
@@ -16,18 +23,11 @@ nodes = [{
 "hover_wiggle": false,
 "run_blocks": "When released"
 },
-"position": Vector2(1040, 1220),
+"position": Vector2(920, 1220),
 "type": "Juicy Button"
-}, {
-"id": "VN201",
-"params": {
-"scene": "uid://bxhsnelskqiwg"
-},
-"position": Vector2(1460, 1220),
-"type": "Change Scene"
 }]
 connections = [{
 "from": "VN200",
 "to": "VN201"
 }]
-scene_uid = "uid://dbrbgcpuyugke"
+scene_uid = "uid://d1skq2aohsaqo"

@@ -21,13 +21,13 @@ nodes = [{
 }, {
 "id": "VN201",
 "params": {
-"scene": "uid://bxhsnelskqiwg"
+"scene": "uid://dknm1dugda01g"
 },
-"position": Vector2(1460, 1220),
+"position": Vector2(1580, 1220),
 "type": "Change Scene"
 }]
 connections = [{
 "from": "VN200",
 "to": "VN201"
 }]
-scene_uid = "uid://dbrbgcpuyugke"
+scene_uid = "uid://ecr38hifxkj2"

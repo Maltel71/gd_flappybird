@@ -40,6 +40,7 @@ theme = ExtResource("6_nsvrx")
 text = "0"
 
 [node name="BrunoStartscreenPanel" type="Sprite2D" parent="." unique_id=1866711377]
+modulate = Color(1, 0.7183197, 0.41617897, 1)
 position = Vector2(1096, 477)
 texture = ExtResource("7_bhb0r")
 

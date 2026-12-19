@@ -2,8 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_65y8s"]
 [ext_resource type="Resource" uid="uid://bpwy1iuptrrnv" path="res://day/3_friday/iguana/axel_visuract_scenes/visuract_graphs/axel_ground_Axel_Ground.tres" id="2_v2br0"]
-[ext_resource type="Texture2D" uid="uid://bbm4r58mca3cd" path="res://malte/sprites/malte_ground_01.png" id="3_hm2eh"]
+[ext_resource type="Texture2D" uid="uid://dy3eawgrd0xxe" path="res://day/3_friday/iguana/axel_visuract_scenes/axel_mark.png" id="3_w3b0t"]
 [ext_resource type="Resource" uid="uid://cgykdoitxrh2k" path="res://day/3_friday/iguana/axel_visuract_scenes/visuract_graphs/axel_ground_DeathArea.tres" id="4_fjjej"]
+[ext_resource type="Texture2D" uid="uid://blfqqok0wdtdp" path="res://day/3_friday/iguana/axel_visuract_scenes/axel_moln.png" id="5_y2pqb"]
+[ext_resource type="Texture2D" uid="uid://bfd7sm0x4ltsq" path="res://day/3_friday/iguana/axel_visuract_scenes/axel_moln_02.png" id="6_2jxhu"]
 
 [sub_resource type="Animation" id="Animation_d61ah"]
 length = 0.001
@@ -22,7 +24,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_jco1m"]
 resource_name = "axel_ground_anim"
-length = 3.0000000000000004
+length = 12.0
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -31,7 +33,7 @@ tracks/0/path = NodePath("Sprite2D:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 3),
+"times": PackedFloat32Array(0, 12),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(734.995, 543), Vector2(-1185, 543)]
@@ -62,15 +64,52 @@ autoplay = &"RESET"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=505108508]
 position = Vector2(927, 543)
-texture = ExtResource("3_hm2eh")
+texture = ExtResource("3_w3b0t")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2092239384]
 position = Vector2(1920, 0)
-texture = ExtResource("3_hm2eh")
+texture = ExtResource("3_w3b0t")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Sprite2D" unique_id=948471714]
 position = Vector2(3840, 0)
-texture = ExtResource("3_hm2eh")
+texture = ExtResource("3_w3b0t")
+
+[node name="AxelMoln" type="Sprite2D" parent="Sprite2D" unique_id=1521525151]
+modulate = Color(1, 1, 1, 0.21960784)
+position = Vector2(1524, -262)
+rotation = -1.9545376
+texture = ExtResource("5_y2pqb")
+
+[node name="AxelMoln02" type="Sprite2D" parent="Sprite2D" unique_id=1370848879]
+modulate = Color(1, 1, 1, 0.21960784)
+position = Vector2(2496, -198.00003)
+rotation = 0.18976057
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("6_2jxhu")
+
+[node name="AxelMoln2" type="Sprite2D" parent="Sprite2D" unique_id=52467768]
+modulate = Color(1, 1, 1, 0.21960784)
+position = Vector2(3459.3726, -164.57199)
+rotation = -1.6481934
+texture = ExtResource("5_y2pqb")
+
+[node name="AxelMoln03" type="Sprite2D" parent="Sprite2D" unique_id=514558678]
+modulate = Color(1, 1, 1, 0.21960784)
+position = Vector2(4431.372, -100.57202)
+rotation = -2.6436365
+texture = ExtResource("6_2jxhu")
+
+[node name="AxelMoln3" type="Sprite2D" parent="Sprite2D" unique_id=863035483]
+modulate = Color(1, 1, 1, 0.21960784)
+position = Vector2(-348.1577, -275.3246)
+rotation = -1.6481934
+texture = ExtResource("5_y2pqb")
+
+[node name="AxelMoln04" type="Sprite2D" parent="Sprite2D" unique_id=111560378]
+modulate = Color(1, 1, 1, 0.21960784)
+position = Vector2(623.84204, -211.32462)
+rotation = -2.6436365
+texture = ExtResource("6_2jxhu")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1707946921]
 

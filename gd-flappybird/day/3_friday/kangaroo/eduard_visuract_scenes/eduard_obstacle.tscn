@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_1fiou"]
 [ext_resource type="Resource" uid="uid://dwhnrerrhp5xk" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_obstacle.tres" id="2_ghglp"]
-[ext_resource type="Texture2D" uid="uid://b7q03vtaqu315" path="res://malte/sprites/malte_wall_01.png" id="3_wmqkw"]
+[ext_resource type="Texture2D" uid="uid://bnx7osd57w6aq" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/Sprites/eduard_monster.png" id="3_04ytl"]
+[ext_resource type="Texture2D" uid="uid://bwdu0ocodidoo" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/Sprites/eduard_hinder.png" id="4_mqcex"]
 [ext_resource type="Resource" uid="uid://dmat51jlumohb" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_scorezone.tres" id="4_nfao6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mlerw"]
@@ -19,12 +20,21 @@ script = ExtResource("1_1fiou")
 graph = ExtResource("2_ghglp")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1511844230]
-position = Vector2(0, -710)
-texture = ExtResource("3_wmqkw")
+position = Vector2(-51, -497)
+rotation = -3.1415927
+texture = ExtResource("3_04ytl")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=298269132]
-position = Vector2(0, 467)
-texture = ExtResource("3_wmqkw")
+position = Vector2(113.18108, 405.64035)
+rotation = -0.12589365
+scale = Vector2(1, 1.9180244)
+texture = ExtResource("4_mqcex")
+
+[node name="Bottom2" type="Sprite2D" parent="." unique_id=756544391]
+position = Vector2(-93, -929)
+rotation = -3.1415927
+scale = Vector2(1, 1.6359639)
+texture = ExtResource("4_mqcex")
 
 [node name="Top_Collider" type="CollisionShape2D" parent="." unique_id=1941221746]
 position = Vector2(-6.5, -711)
