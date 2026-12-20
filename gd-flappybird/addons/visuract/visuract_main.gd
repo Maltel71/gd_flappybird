@@ -1364,7 +1364,8 @@ func _add_scene_entry(box: VBoxContainer, data: Dictionary) -> void:
 	point.kind = "node"
 	point.value = String(data.get("spawn_point", ""))
 	point.custom_minimum_size = Vector2(150, 0)
-	point.options = _node_options()
+	## (what touched me) spawns where the toucher is - a hit effect, say.
+	point.options = [TOUCHER_OPTION] + _node_options()
 	point.normalizer = _shorten_node_path
 	point.value_changed.connect(_autosave)
 	var point_row := _labeled_row(Lang.t("Spawn Point"), [point])

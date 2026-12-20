@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_d0una"]
 [ext_resource type="Resource" uid="uid://dmx17puny1pxi" path="res://day/2_thursday/flamingo/oliver/visuract_graphs/oliver_game_over_menu_Oliver_GameOver_Menu.tres" id="2_gkww8"]
 [ext_resource type="Resource" uid="uid://bbdxte111yyjm" path="res://day/2_thursday/flamingo/oliver/visuract_graphs/oliver_game_over_menu_Restart.tres" id="3_pfl0d"]
+[ext_resource type="Resource" uid="uid://gtsjvwbv4m4y" path="res://day/2_thursday/flamingo/oliver/visuract_graphs/oliver_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bd5xwefvkark0" path="res://day/2_thursday/flamingo/oliver/visuract_graphs/oliver_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Oliver_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -39,3 +41,23 @@ offset_bottom = 480.0
 text = "Restart"
 script = ExtResource("1_d0una")
 graph = ExtResource("3_pfl0d")
+
+[node name="MainMenu" type="Button" parent="." unique_id=200035544]
+layout_mode = 0
+offset_left = 925.6
+offset_top = 523.0
+offset_right = 1025.6
+offset_bottom = 554.0
+text = "Main Menu"
+script = ExtResource("1_d0una")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1295428767]
+layout_mode = 0
+offset_left = 925.6
+offset_top = 574.0
+offset_right = 1025.6
+offset_bottom = 605.0
+text = "Quit"
+script = ExtResource("1_d0una")
+graph = ExtResource("91_quit")

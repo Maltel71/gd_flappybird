@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://bto15fk2sqk5y" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_game_over_menu_Jun_GameOver_Menu.tres" id="2_1x46o"]
 [ext_resource type="Resource" uid="uid://58j0017qsrqx" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_game_over_menu_Restart.tres" id="3_6gkof"]
 [ext_resource type="Texture2D" uid="uid://dui3m6gt84qvu" path="res://day/1_wednesday/anthelope/jun/sprites/jun_bakgrund_blue.png" id="4_4dx3p"]
+[ext_resource type="Resource" uid="uid://cpnoavq1uewk2" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://0v6ngj6fhsrl" path="res://day/1_wednesday/anthelope/jun/visuract_graphs/jun_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Jun_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -46,3 +48,23 @@ offset_bottom = 611.0
 text = "Restart?"
 script = ExtResource("1_i3fqs")
 graph = ExtResource("3_6gkof")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1250797845]
+layout_mode = 0
+offset_left = 780.0
+offset_top = 631.0
+offset_right = 1100.0
+offset_bottom = 714.0
+text = "Main Menu"
+script = ExtResource("1_i3fqs")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=302142728]
+layout_mode = 0
+offset_left = 780.0
+offset_top = 734.0
+offset_right = 1100.0
+offset_bottom = 817.0
+text = "Quit"
+script = ExtResource("1_i3fqs")
+graph = ExtResource("91_quit")

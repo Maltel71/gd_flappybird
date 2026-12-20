@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://buiprau0dulek" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_game_over_menu_Ditte_GameOver_Menu.tres" id="2_tq3qv"]
 [ext_resource type="Resource" uid="uid://t4mu7n0txaqb" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_game_over_menu_Restart.tres" id="3_0sqq5"]
 [ext_resource type="Texture2D" uid="uid://2q0622im3ln0" path="res://day/1_wednesday/cheetah/ditte/sprites/backgrund/bg.png" id="4_nsw43"]
+[ext_resource type="Resource" uid="uid://becxxxgjlpi42" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://cl6itphe6xtmf" path="res://day/1_wednesday/cheetah/ditte/visuract_graphs/ditte_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Ditte_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -51,3 +53,25 @@ theme_override_colors/font_color = Color(0.32156864, 0.27058825, 0.654902, 1)
 text = "Restart?"
 script = ExtResource("1_d5suf")
 graph = ExtResource("3_0sqq5")
+
+[node name="MainMenu" type="Button" parent="." unique_id=250013383]
+layout_mode = 0
+theme_override_colors/font_color = Color(0.32156864, 0.27058825, 0.654902, 1)
+offset_left = 793.0
+offset_top = 643.0
+offset_right = 1113.0
+offset_bottom = 726.0
+text = "Main Menu"
+script = ExtResource("1_d5suf")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=616819858]
+layout_mode = 0
+theme_override_colors/font_color = Color(0.32156864, 0.27058825, 0.654902, 1)
+offset_left = 793.0
+offset_top = 746.0
+offset_right = 1113.0
+offset_bottom = 829.0
+text = "Quit"
+script = ExtResource("1_d5suf")
+graph = ExtResource("91_quit")

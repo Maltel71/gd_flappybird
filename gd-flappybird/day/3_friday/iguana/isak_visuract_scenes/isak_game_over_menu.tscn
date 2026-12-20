@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_cule3"]
 [ext_resource type="Resource" uid="uid://drrlp6684wjt1" path="res://day/3_friday/iguana/isak_visuract_scenes/visuract_graphs/isak_game_over_menu_Isak_GameOver_Menu.tres" id="2_6kr3n"]
 [ext_resource type="Resource" uid="uid://cmame174pg60b" path="res://day/3_friday/iguana/isak_visuract_scenes/visuract_graphs/isak_game_over_menu_Restart.tres" id="3_og8y6"]
+[ext_resource type="Resource" uid="uid://dbqaw1ovbnrt4" path="res://day/3_friday/iguana/isak_visuract_scenes/visuract_graphs/isak_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://cgsddsx354g3r" path="res://day/3_friday/iguana/isak_visuract_scenes/visuract_graphs/isak_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Isak_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 607.0
 text = "Restart?"
 script = ExtResource("1_cule3")
 graph = ExtResource("3_og8y6")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1348976840]
+layout_mode = 0
+offset_left = 856.0
+offset_top = 627.0
+offset_right = 1176.0
+offset_bottom = 710.0
+text = "Main Menu"
+script = ExtResource("1_cule3")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1326652084]
+layout_mode = 0
+offset_left = 856.0
+offset_top = 730.0
+offset_right = 1176.0
+offset_bottom = 813.0
+text = "Quit"
+script = ExtResource("1_cule3")
+graph = ExtResource("91_quit")

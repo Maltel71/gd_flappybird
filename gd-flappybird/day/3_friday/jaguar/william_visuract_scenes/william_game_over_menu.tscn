@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_j0avw"]
 [ext_resource type="Resource" uid="uid://d3h2dxn2cv0so" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_game_over_menu_William_GameOver_Menu.tres" id="2_bemv3"]
 [ext_resource type="Resource" uid="uid://bxoqt2us6xcs5" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_game_over_menu_Restart.tres" id="3_5qyal"]
+[ext_resource type="Resource" uid="uid://d1esf7q54pf8e" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bkpimtea23lp4" path="res://day/3_friday/jaguar/william_visuract_scenes/visuract_graphs/william_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="William_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 632.0
 text = "Restart"
 script = ExtResource("1_j0avw")
 graph = ExtResource("3_5qyal")
+
+[node name="MainMenu" type="Button" parent="." unique_id=227992538]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 652.0
+offset_right = 1113.0
+offset_bottom = 735.0
+text = "Main Menu"
+script = ExtResource("1_j0avw")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1429312984]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 755.0
+offset_right = 1113.0
+offset_bottom = 838.0
+text = "Quit"
+script = ExtResource("1_j0avw")
+graph = ExtResource("91_quit")

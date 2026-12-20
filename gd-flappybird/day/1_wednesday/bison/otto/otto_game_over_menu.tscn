@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://d0n2ugvl6me3a" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_game_over_menu_Otto_GameOver_Menu.tres" id="2_vvu51"]
 [ext_resource type="Resource" uid="uid://cl4xmm4d1qk5v" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_game_over_menu_Restart.tres" id="3_kdswj"]
 [ext_resource type="Texture2D" uid="uid://mg2smxso5a3g" path="res://day/1_wednesday/bison/otto/sprites/ottosun_bakgrund.png" id="4_tvq4e"]
+[ext_resource type="Resource" uid="uid://s15w3r76y62c" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bxmqqu2mcb6d2" path="res://day/1_wednesday/bison/otto/visuract_graphs/otto_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Otto_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -47,3 +49,23 @@ offset_bottom = 550.0
 text = "Restart?"
 script = ExtResource("1_5ayn6")
 graph = ExtResource("3_kdswj")
+
+[node name="MainMenu" type="Button" parent="." unique_id=180521324]
+layout_mode = 0
+offset_left = 1054.0
+offset_top = 570.0
+offset_right = 1374.0
+offset_bottom = 653.0
+text = "Main Menu"
+script = ExtResource("1_5ayn6")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=284570285]
+layout_mode = 0
+offset_left = 1054.0
+offset_top = 673.0
+offset_right = 1374.0
+offset_bottom = 756.0
+text = "Quit"
+script = ExtResource("1_5ayn6")
+graph = ExtResource("91_quit")

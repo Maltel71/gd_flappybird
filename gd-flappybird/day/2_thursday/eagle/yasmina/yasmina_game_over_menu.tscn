@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_2ln1i"]
 [ext_resource type="Resource" uid="uid://cu15ga0nxj6ka" path="res://day/2_thursday/eagle/yasmina/visuract_graphs/yasmina_game_over_menu_Yasmina_GameOver_Menu.tres" id="2_pb5n3"]
 [ext_resource type="Resource" uid="uid://cbhauw68u84lk" path="res://day/2_thursday/eagle/yasmina/visuract_graphs/yasmina_game_over_menu_Restart.tres" id="3_7da2l"]
+[ext_resource type="Resource" uid="uid://d34i5g1j17o23" path="res://day/2_thursday/eagle/yasmina/visuract_graphs/yasmina_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bp1xennyuaqil" path="res://day/2_thursday/eagle/yasmina/visuract_graphs/yasmina_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Yasmina_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -39,3 +41,23 @@ offset_bottom = 480.0
 text = "Restart"
 script = ExtResource("1_2ln1i")
 graph = ExtResource("3_7da2l")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1447402586]
+layout_mode = 0
+offset_left = 925.6
+offset_top = 523.0
+offset_right = 1025.6
+offset_bottom = 554.0
+text = "Main Menu"
+script = ExtResource("1_2ln1i")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1351976312]
+layout_mode = 0
+offset_left = 925.6
+offset_top = 574.0
+offset_right = 1025.6
+offset_bottom = 605.0
+text = "Quit"
+script = ExtResource("1_2ln1i")
+graph = ExtResource("91_quit")

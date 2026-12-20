@@ -7,6 +7,8 @@
 [ext_resource type="Resource" uid="uid://dx7bpamkh5cou" path="res://day/2_thursday/eagle/theo/visuract_graphs/theo_game_over_menu_Restart.tres" id="3_lhiir"]
 [ext_resource type="Texture2D" uid="uid://u2x1olrbgr7q" path="res://day/2_thursday/eagle/theo/sprites/theo_button_menu.png" id="5_8bs5g"]
 [ext_resource type="Texture2D" uid="uid://clr6x8x738h4s" path="res://day/2_thursday/eagle/theo/sprites/theo_button_replay.png" id="6_8xru7"]
+[ext_resource type="Resource" uid="uid://bnknsybq0r0mo" path="res://day/2_thursday/eagle/theo/visuract_graphs/theo_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://jwk6l0hyipwn" path="res://day/2_thursday/eagle/theo/visuract_graphs/theo_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Theo_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -59,3 +61,28 @@ texture = ExtResource("6_8xru7")
 [node name="TheoButtonMenu" type="Sprite2D" parent="." unique_id=1801875300]
 position = Vector2(959, 852)
 texture = ExtResource("5_8bs5g")
+
+[node name="MainMenu" type="Button" parent="." unique_id=365862673]
+layout_mode = 0
+offset_left = 700.0
+offset_top = 712.0
+offset_right = 1218.0
+offset_bottom = 1015.0
+flat = true
+tooltip_text = "Main Menu"
+script = ExtResource("1_mb04i")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=2134632750]
+layout_mode = 0
+offset_left = 1290.0
+offset_top = 822.0
+offset_right = 1530.0
+offset_bottom = 905.0
+text = "Quit"
+theme_override_colors/font_color = Color(0.6862745, 0.18039216, 0.3254902, 1)
+theme_override_colors/font_hover_color = Color(0.85, 0.3, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+script = ExtResource("1_mb04i")
+graph = ExtResource("91_quit")

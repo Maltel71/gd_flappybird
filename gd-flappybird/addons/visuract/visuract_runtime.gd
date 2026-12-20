@@ -490,6 +490,8 @@ func _execute(node: Dictionary, delta: float) -> bool:
 			_point_where_moving(delta, params)
 		"Point At":
 			_point_at(delta, params)
+		"Follow Mouse":
+			_follow_mouse(delta, params)
 		"Visibility":
 			var seen := _resolve(params)
 			match String(params.get("action", "Hide")):
@@ -984,6 +986,40 @@ func _point_at(delta: float, params: Dictionary) -> void:
 	var turn: float = params.get("turn_speed", 50.0)
 	var weight := 1.0 if turn >= 100.0 else 1.0 - exp(-turn / 5.0 * delta)
 	turner.global_rotation = lerp_angle(turner.global_rotation, wanted, weight)
+
+
+## Where Follow Mouse first ran. The axis it doesn't follow is held here, so
+## bumping into something can't push the node off its line.
+var _follow_home := Vector2.INF
+
+## Moves toward the mouse on the picked axis. Speed 100 snaps, lower glides
+## behind. A RigidBody2D is steered by its velocity, so physics, collisions
+## and Point Where Moving keep working.
+func _follow_mouse(delta: float, params: Dictionary) -> void:
+	if not is_class("Node2D"):
+		return
+	var here: Vector2 = get("global_position")
+	if _follow_home == Vector2.INF:
+		_follow_home = here
+	var spot: Vector2 = call("get_global_mouse_position")
+	match String(params.get("axis", "Up and down")):
+		"Up and down":
+			spot.x = _follow_home.x
+		"Left and right":
+			spot.y = _follow_home.y
+	var follow: float = params.get("speed", 50.0)
+	var weight := 1.0 if follow >= 100.0 else 1.0 - exp(-follow / 5.0 * delta)
+	var step := (spot - here) * weight
+	var velocity := step / delta if delta > 0.0 else Vector2.ZERO
+
+	if is_class("RigidBody2D"):
+		set("sleeping", false)
+		set("linear_velocity", velocity)
+	elif has_method("move_and_slide"):
+		set("velocity", velocity)
+		call("move_and_slide")
+	else:
+		set("global_position", here + step)
 
 
 ## Mirrors the art by flipping each visual child's X scale. Not the body

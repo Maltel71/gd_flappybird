@@ -4,6 +4,8 @@
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_wj3ww"]
 [ext_resource type="Resource" uid="uid://dgbyi7vo12lir" path="res://day/2_thursday/eagle/aaritro/visuract_graphs/aaritro_game_over_menu_Aaritro_GameOver_Menu.tres" id="2_3sb6j"]
 [ext_resource type="Resource" uid="uid://bpq68in0h32w" path="res://day/2_thursday/eagle/aaritro/visuract_graphs/aaritro_game_over_menu_Restart.tres" id="3_awwrn"]
+[ext_resource type="Resource" uid="uid://bncdw7sj243ll" path="res://day/2_thursday/eagle/aaritro/visuract_graphs/aaritro_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://cp5ymhdvsmwd6" path="res://day/2_thursday/eagle/aaritro/visuract_graphs/aaritro_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Aaritro_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 609.0
 text = "Restart?"
 script = ExtResource("1_b3w3d")
 graph = ExtResource("3_awwrn")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1875651415]
+layout_mode = 0
+offset_left = 861.0
+offset_top = 629.0
+offset_right = 1181.0
+offset_bottom = 712.0
+text = "Main Menu"
+script = ExtResource("1_b3w3d")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1314302567]
+layout_mode = 0
+offset_left = 861.0
+offset_top = 732.0
+offset_right = 1181.0
+offset_bottom = 815.0
+text = "Quit"
+script = ExtResource("1_b3w3d")
+graph = ExtResource("91_quit")

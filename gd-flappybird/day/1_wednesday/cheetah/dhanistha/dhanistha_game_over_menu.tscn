@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://bhrf54ubij6tr" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_game_over_menu_Dhanistha_GameOver_Menu.tres" id="2_0j5nx"]
 [ext_resource type="Resource" uid="uid://qx71g0siek6c" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_game_over_menu_Restart.tres" id="3_dtyue"]
 [ext_resource type="Texture2D" uid="uid://depy5wym02qv8" path="res://day/1_wednesday/cheetah/dhanistha/sprites/dhanistha_bakgrund.png" id="4_skn4o"]
+[ext_resource type="Resource" uid="uid://dcqtnvisx23j7" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://enuwafd45gg7" path="res://day/1_wednesday/cheetah/dhanistha/visuract_graphs/dhanistha_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Dhanistha_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -50,3 +52,25 @@ theme_override_colors/font_color = Color(0.69411767, 0.4392157, 0.7490196, 1)
 text = "Restart"
 script = ExtResource("1_00wog")
 graph = ExtResource("3_dtyue")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1031247021]
+layout_mode = 0
+theme_override_colors/font_color = Color(0.69411767, 0.4392157, 0.7490196, 1)
+offset_left = 814.0
+offset_top = 676.0
+offset_right = 1134.0
+offset_bottom = 759.0
+text = "Main Menu"
+script = ExtResource("1_00wog")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=998017869]
+layout_mode = 0
+theme_override_colors/font_color = Color(0.69411767, 0.4392157, 0.7490196, 1)
+offset_left = 814.0
+offset_top = 779.0
+offset_right = 1134.0
+offset_bottom = 862.0
+text = "Quit"
+script = ExtResource("1_00wog")
+graph = ExtResource("91_quit")

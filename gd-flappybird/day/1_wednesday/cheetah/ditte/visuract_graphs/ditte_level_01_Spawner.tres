@@ -51,7 +51,7 @@ nodes = [{
 }, {
 "id": "VN138",
 "params": {
-"seconds": 0.5
+"seconds": 1.0
 },
 "position": Vector2(1240, 460),
 "type": "Wait"

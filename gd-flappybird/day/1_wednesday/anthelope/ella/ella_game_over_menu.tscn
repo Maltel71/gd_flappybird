@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://u7wesg4rs7xs" path="res://day/1_wednesday/anthelope/ella/visuract_graphs/ella_game_over_menu_Ella_GameOver_Menu.tres" id="2_qfp4p"]
 [ext_resource type="Resource" uid="uid://chxhrf0lvfgiw" path="res://day/1_wednesday/anthelope/ella/visuract_graphs/ella_game_over_menu_Restart.tres" id="3_nv450"]
 [ext_resource type="Texture2D" uid="uid://slfcyxd5vk0s" path="res://day/1_wednesday/anthelope/ella/sprites/ella_bg.png" id="5_34h05"]
+[ext_resource type="Resource" uid="uid://saw05dl3g17t" path="res://day/1_wednesday/anthelope/ella/visuract_graphs/ella_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://h1ouyiyy5guc" path="res://day/1_wednesday/anthelope/ella/visuract_graphs/ella_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Ella_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -48,3 +50,23 @@ z_index = -10
 position = Vector2(959, 543)
 scale = Vector2(1, 1.0055555)
 texture = ExtResource("5_34h05")
+
+[node name="MainMenu" type="Button" parent="." unique_id=423946139]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 676.0
+offset_right = 1102.0
+offset_bottom = 759.0
+text = "Main Menu"
+script = ExtResource("1_ns1ry")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=947876999]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 779.0
+offset_right = 1102.0
+offset_bottom = 862.0
+text = "Quit"
+script = ExtResource("1_ns1ry")
+graph = ExtResource("91_quit")

@@ -6,6 +6,8 @@
 [ext_resource type="Resource" uid="uid://br5yc764gfx0u" path="res://day/1_wednesday/cheetah/samuel/visuract_graphs/samuel_game_over_menu_Restart.tres" id="3_xnvtt"]
 [ext_resource type="Texture2D" uid="uid://dqqo1vdmjs2bt" path="res://day/1_wednesday/cheetah/samuel/sprites/samuel_backg_01.png" id="5_m60oc"]
 [ext_resource type="Texture2D" uid="uid://cpok20af7jfmi" path="res://day/1_wednesday/cheetah/samuel/sprites/samuel_backg_fog_01.png" id="6_gdiw8"]
+[ext_resource type="Resource" uid="uid://bj7yqloop1qrf" path="res://day/1_wednesday/cheetah/samuel/visuract_graphs/samuel_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bjxunjs1buj38" path="res://day/1_wednesday/cheetah/samuel/visuract_graphs/samuel_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Samuel_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -60,3 +62,27 @@ texture = ExtResource("5_m60oc")
 [node name="SamuelBackgFog01" type="Sprite2D" parent="." unique_id=2048805503]
 position = Vector2(1561, 859)
 texture = ExtResource("6_gdiw8")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1011648019]
+layout_mode = 0
+theme = ExtResource("3_n0alp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+offset_left = 1403.0
+offset_top = 1019.0
+offset_right = 1723.0
+offset_bottom = 1102.0
+text = "Main Menu"
+script = ExtResource("1_hjttd")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=226938843]
+layout_mode = 0
+theme = ExtResource("3_n0alp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+offset_left = 1403.0
+offset_top = 1122.0
+offset_right = 1723.0
+offset_bottom = 1205.0
+text = "Quit"
+script = ExtResource("1_hjttd")
+graph = ExtResource("91_quit")

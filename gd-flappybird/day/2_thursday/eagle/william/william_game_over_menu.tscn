@@ -5,6 +5,10 @@
 [ext_resource type="Resource" uid="uid://dejjt3prqi5mo" path="res://day/2_thursday/eagle/william/visuract_graphs/william_game_over_menu_William_GameOver_Menu.tres" id="2_bemv3"]
 [ext_resource type="Resource" uid="uid://bd3m3yfek7mur" path="res://day/2_thursday/eagle/william/visuract_graphs/william_game_over_menu_Restart.tres" id="3_5qyal"]
 [ext_resource type="Texture2D" uid="uid://3qshdtntyenc" path="res://day/2_thursday/eagle/william/sprites/William_Dion_bg.png" id="4_anb7p"]
+[ext_resource type="Resource" uid="uid://c2sro7lyrlycm" path="res://day/2_thursday/eagle/william/visuract_graphs/william_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Texture2D" uid="uid://snu4hhm74m2o" path="res://day/2_thursday/eagle/william/sprites/william_knapp_menu.png" id="92_mainmenuicon"]
+[ext_resource type="Resource" uid="uid://dfomr1wkja1he" path="res://day/2_thursday/eagle/william/visuract_graphs/william_game_over_menu_Quit.tres" id="91_quit"]
+[ext_resource type="Texture2D" uid="uid://ygka7edysn05" path="res://day/2_thursday/eagle/william/sprites/william_knapp_quit.png" id="93_quiticon"]
 
 [node name="William_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -47,3 +51,29 @@ offset_bottom = 733.0
 text = "Restart"
 script = ExtResource("1_j0avw")
 graph = ExtResource("3_5qyal")
+
+[node name="MainMenu" type="Button" parent="." unique_id=579402028]
+layout_mode = 0
+offset_left = 838.0
+offset_top = 753.0
+offset_right = 1098.0
+offset_bottom = 849.0
+flat = true
+icon = ExtResource("92_mainmenuicon")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_j0avw")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1454258844]
+layout_mode = 0
+offset_left = 838.0
+offset_top = 869.0
+offset_right = 1098.0
+offset_bottom = 965.0
+flat = true
+icon = ExtResource("93_quiticon")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_j0avw")
+graph = ExtResource("91_quit")

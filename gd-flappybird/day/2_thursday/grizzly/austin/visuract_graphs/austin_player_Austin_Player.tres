@@ -25,6 +25,14 @@ nodes = [{
 "position": Vector2(200, 660),
 "type": "On Button Pressed"
 }, {
+"id": "VN63",
+"params": {
+"button": "Mouse Left",
+"mode": "When pressed"
+},
+"position": Vector2(200, 880),
+"type": "On Button Pressed"
+}, {
 "id": "VN5",
 "params": {
 "scope": "Whole game",
@@ -34,14 +42,6 @@ nodes = [{
 "position": Vector2(560, 660),
 "type": "Only If"
 }, {
-"id": "VN6",
-"params": {
-"action": "Turn on",
-"strength": 100.0
-},
-"position": Vector2(940, 660),
-"type": "Gravity"
-}, {
 "id": "VN8",
 "params": {
 "mode": "Set to",
@@ -49,24 +49,20 @@ nodes = [{
 "value": "On",
 "variable_name": "started"
 },
-"position": Vector2(1740, 660),
+"position": Vector2(940, 660),
 "type": "Remember"
-}, {
-"id": "VN7",
-"params": {
-"direction": "Up",
-"flip_to_face": true,
-"speed": 350.0
-},
-"position": Vector2(1380, 660),
-"type": "Launch"
 }, {
 "id": "VN9",
 "params": {
 "signal_name": "start"
 },
-"position": Vector2(2100, 660),
+"position": Vector2(1300, 660),
 "type": "Send Signal"
+}, {
+"id": "VN0",
+"params": {},
+"position": Vector2(200, 40),
+"type": "On Every Frame"
 }, {
 "id": "VN62",
 "params": {
@@ -75,13 +71,49 @@ nodes = [{
 "turn_speed": 50.0,
 "up_angle": -20.0
 },
-"position": Vector2(720, 60),
+"position": Vector2(560, 40),
 "type": "Point Where Moving"
 }, {
-"id": "VN0",
-"params": {},
-"position": Vector2(280, 40),
-"type": "On Every Frame"
+"id": "VN64",
+"params": {
+"scope": "Whole game",
+"test": "is On",
+"variable_name": "started"
+},
+"position": Vector2(560, 240),
+"type": "Only If"
+}, {
+"id": "VN65",
+"params": {
+"scope": "Whole game",
+"test": "is Off",
+"variable_name": "dead"
+},
+"position": Vector2(940, 240),
+"type": "Only If"
+}, {
+"id": "VN66",
+"params": {
+"axis": "Up and down",
+"speed": 50.0
+},
+"position": Vector2(1320, 240),
+"type": "Follow Mouse"
+}, {
+"id": "VN67",
+"params": {
+"listen_for": "dead"
+},
+"position": Vector2(200, 1100),
+"type": "On Signal"
+}, {
+"id": "VN68",
+"params": {
+"action": "Turn on",
+"strength": 100.0
+},
+"position": Vector2(560, 1100),
+"type": "Gravity"
 }]
 connections = [{
 "from": "VN2",
@@ -90,13 +122,10 @@ connections = [{
 "from": "VN4",
 "to": "VN5"
 }, {
+"from": "VN63",
+"to": "VN5"
+}, {
 "from": "VN5",
-"to": "VN6"
-}, {
-"from": "VN6",
-"to": "VN7"
-}, {
-"from": "VN7",
 "to": "VN8"
 }, {
 "from": "VN8",
@@ -104,5 +133,17 @@ connections = [{
 }, {
 "from": "VN0",
 "to": "VN62"
+}, {
+"from": "VN0",
+"to": "VN64"
+}, {
+"from": "VN64",
+"to": "VN65"
+}, {
+"from": "VN65",
+"to": "VN66"
+}, {
+"from": "VN67",
+"to": "VN68"
 }]
 scene_uid = "uid://k1fdmrgrpl2c"

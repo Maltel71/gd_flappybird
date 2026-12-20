@@ -4,6 +4,8 @@
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_x26nf"]
 [ext_resource type="Resource" uid="uid://471pxtm47usb" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_game_over_menu_Eduard_GameOver_Menu.tres" id="2_21nfb"]
 [ext_resource type="Resource" uid="uid://ddlardifym0ub" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_game_over_menu_Restart.tres" id="3_8sn72"]
+[ext_resource type="Resource" uid="uid://c8awfruk6hnuu" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://b7sts5e80hp4t" path="res://day/3_friday/kangaroo/eduard_visuract_scenes/visuract_graphs/eduard_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Eduard_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 626.0
 text = "Restart?"
 script = ExtResource("1_l8d23")
 graph = ExtResource("3_8sn72")
+
+[node name="MainMenu" type="Button" parent="." unique_id=542292975]
+layout_mode = 0
+offset_left = 836.0
+offset_top = 646.0
+offset_right = 1156.0
+offset_bottom = 729.0
+text = "Main Menu"
+script = ExtResource("1_l8d23")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1166042002]
+layout_mode = 0
+offset_left = 836.0
+offset_top = 749.0
+offset_right = 1156.0
+offset_bottom = 832.0
+text = "Quit"
+script = ExtResource("1_l8d23")
+graph = ExtResource("91_quit")

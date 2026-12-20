@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_e66xp"]
 [ext_resource type="Resource" uid="uid://xg813poxiorp" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_game_over_menu_Arvid_GameOver_Menu.tres" id="2_iw5gp"]
 [ext_resource type="Resource" uid="uid://3t6wr08w71ue" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_game_over_menu_Restart.tres" id="3_jnm5p"]
+[ext_resource type="Resource" uid="uid://buwmr6c4s2nqx" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://dvba7vmtp66ub" path="res://day/3_friday/iguana/arvid_visuract_scenes/visuract_graphs/arvid_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Arvid_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 615.0
 text = "Restart?"
 script = ExtResource("1_e66xp")
 graph = ExtResource("3_jnm5p")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1852618007]
+layout_mode = 0
+offset_left = 818.0
+offset_top = 635.0
+offset_right = 1138.0
+offset_bottom = 718.0
+text = "Main Menu"
+script = ExtResource("1_e66xp")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1564589642]
+layout_mode = 0
+offset_left = 818.0
+offset_top = 738.0
+offset_right = 1138.0
+offset_bottom = 821.0
+text = "Quit"
+script = ExtResource("1_e66xp")
+graph = ExtResource("91_quit")

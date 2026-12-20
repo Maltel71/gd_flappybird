@@ -7,11 +7,20 @@ script = ExtResource("1_6f1qi")
 nodes = [{
 "id": "VN20",
 "params": {
-"kind": "Anything",
-"only_named": ""
+"kind": "Bodies only",
+"only_named": "Isak_Player"
 },
 "position": Vector2(920, 800),
 "type": "On Body or Area Entered"
+}, {
+"id": "VN22",
+"params": {
+"scope": "Whole game",
+"test": "is Off",
+"variable_name": "dead"
+},
+"position": Vector2(1320, 800),
+"type": "Only If"
 }, {
 "id": "VN21",
 "params": {
@@ -20,11 +29,14 @@ nodes = [{
 "value": "1",
 "variable_name": "score"
 },
-"position": Vector2(1320, 800),
+"position": Vector2(1700, 800),
 "type": "Remember"
 }]
 connections = [{
 "from": "VN20",
+"to": "VN22"
+}, {
+"from": "VN22",
 "to": "VN21"
 }]
 scene_uid = "uid://bvy5e7xpar4ki"

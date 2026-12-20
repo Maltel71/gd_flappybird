@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://b671qmc430jao" path="res://day/2_thursday/grizzly/zuz/sprites/zuzu_Flappy_Ted.png" id="3_cougo"]
 [ext_resource type="Resource" uid="uid://vrfo3yjmwbtn" path="res://day/2_thursday/grizzly/zuz/visuract_graphs/zuz_game_over_menu_Restart.tres" id="3_jal6p"]
 [ext_resource type="AudioStream" uid="uid://caljl4hp1bcg2" path="res://day/2_thursday/grizzly/zuz/sadsongted.wav" id="5_nw5x0"]
+[ext_resource type="Resource" uid="uid://byo342qj6y000" path="res://day/2_thursday/grizzly/zuz/visuract_graphs/zuz_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://b8nb31t1j7ln8" path="res://day/2_thursday/grizzly/zuz/visuract_graphs/zuz_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Zuz_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -40,3 +42,25 @@ graph = ExtResource("3_jal6p")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1118223421]
 stream = ExtResource("5_nw5x0")
 autoplay = true
+
+[node name="MainMenu" type="Button" parent="." unique_id=762459676]
+layout_mode = 0
+offset_left = 945.0
+offset_top = 789.0
+offset_right = 1347.0
+offset_bottom = 884.0
+flat = true
+tooltip_text = "Main Menu"
+script = ExtResource("1_ip83x")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1303143340]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 915.0
+offset_right = 1128.0
+offset_bottom = 1059.0
+flat = true
+tooltip_text = "Quit"
+script = ExtResource("1_ip83x")
+graph = ExtResource("91_quit")

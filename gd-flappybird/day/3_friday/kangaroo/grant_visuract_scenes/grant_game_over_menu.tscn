@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_qw4mc"]
 [ext_resource type="Resource" uid="uid://c4dprshmlf14d" path="res://day/3_friday/kangaroo/grant_visuract_scenes/visuract_graphs/grant_game_over_menu_Grant_GameOver_Menu.tres" id="2_gecaw"]
 [ext_resource type="Resource" uid="uid://bw1oic8avtw18" path="res://day/3_friday/kangaroo/grant_visuract_scenes/visuract_graphs/grant_game_over_menu_Restart.tres" id="3_7kofj"]
+[ext_resource type="Resource" uid="uid://b3vjrne4oahgc" path="res://day/3_friday/kangaroo/grant_visuract_scenes/visuract_graphs/grant_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bxhb7gghsx24d" path="res://day/3_friday/kangaroo/grant_visuract_scenes/visuract_graphs/grant_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Grant_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 615.0
 text = "Restart"
 script = ExtResource("1_qw4mc")
 graph = ExtResource("3_7kofj")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1018247487]
+layout_mode = 0
+offset_left = 839.0
+offset_top = 635.0
+offset_right = 1159.0
+offset_bottom = 718.0
+text = "Main Menu"
+script = ExtResource("1_qw4mc")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1769086092]
+layout_mode = 0
+offset_left = 839.0
+offset_top = 738.0
+offset_right = 1159.0
+offset_bottom = 821.0
+text = "Quit"
+script = ExtResource("1_qw4mc")
+graph = ExtResource("91_quit")

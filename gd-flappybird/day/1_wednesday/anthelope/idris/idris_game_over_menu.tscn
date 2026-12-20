@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://by03ss7sy35t" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_game_over_menu_Idris_GameOver_Menu.tres" id="2_2tot8"]
 [ext_resource type="Resource" uid="uid://dq4nixek0n6f4" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_game_over_menu_Restart.tres" id="3_e7goc"]
 [ext_resource type="Texture2D" uid="uid://g6lkurqdytxq" path="res://day/1_wednesday/anthelope/idris/sprites/idris_bg_01.png" id="5_33sna"]
+[ext_resource type="Resource" uid="uid://bbcrwtcq3wiqc" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://dbuu1t1yipatw" path="res://day/1_wednesday/anthelope/idris/visuract_graphs/idris_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Idris_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -47,3 +49,25 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Restart?"
 script = ExtResource("1_kq501")
 graph = ExtResource("3_e7goc")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1497871144]
+layout_mode = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+offset_left = 818.0
+offset_top = 652.0
+offset_right = 1138.0
+offset_bottom = 735.0
+text = "Main Menu"
+script = ExtResource("1_kq501")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=203694312]
+layout_mode = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+offset_left = 818.0
+offset_top = 755.0
+offset_right = 1138.0
+offset_bottom = 838.0
+text = "Quit"
+script = ExtResource("1_kq501")
+graph = ExtResource("91_quit")

@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://1tl42p0qajhr" path="res://day/2_thursday/grizzly/kajsa/sprites/kajsa_gameover.png" id="3_d0581"]
 [ext_resource type="Resource" uid="uid://dcv2d1dtd6gye" path="res://day/2_thursday/grizzly/kajsa/visuract_graphs/kajsa_game_over_menu_Restart.tres" id="3_nd524"]
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="4_bt60d"]
+[ext_resource type="Resource" uid="uid://coanpqb0kjuep" path="res://day/2_thursday/grizzly/kajsa/visuract_graphs/kajsa_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://deqxefcx4sqwt" path="res://day/2_thursday/grizzly/kajsa/visuract_graphs/kajsa_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Kajsa_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,25 @@ offset_bottom = 684.0
 theme = ExtResource("4_bt60d")
 script = ExtResource("1_l52q8")
 graph = ExtResource("3_nd524")
+
+[node name="MainMenu" type="Button" parent="." unique_id=352956896]
+layout_mode = 0
+theme = ExtResource("4_bt60d")
+offset_left = 784.5
+offset_top = 704.0
+offset_right = 1104.5
+offset_bottom = 787.0
+text = "Main Menu"
+script = ExtResource("1_l52q8")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1326027820]
+layout_mode = 0
+theme = ExtResource("4_bt60d")
+offset_left = 784.5
+offset_top = 807.0
+offset_right = 1104.5
+offset_bottom = 890.0
+text = "Quit"
+script = ExtResource("1_l52q8")
+graph = ExtResource("91_quit")

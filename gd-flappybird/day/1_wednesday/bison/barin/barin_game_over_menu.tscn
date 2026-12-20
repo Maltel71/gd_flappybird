@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://cpifh1m5axpyy" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_game_over_menu_Barin_GameOver_Menu.tres" id="2_ypyl0"]
 [ext_resource type="Resource" uid="uid://v0b01j3q0ihv" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_game_over_menu_Restart.tres" id="3_vn05c"]
 [ext_resource type="Texture2D" uid="uid://csxji2uxmodsf" path="res://day/1_wednesday/bison/barin/barin_bg.png" id="4_gq3n7"]
+[ext_resource type="Resource" uid="uid://darlskrihbl6y" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://c3x308w6xv08m" path="res://day/1_wednesday/bison/barin/visuract_graphs/barin_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Barin_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -47,3 +49,23 @@ offset_bottom = 653.0
 text = "Restart?"
 script = ExtResource("1_urhxa")
 graph = ExtResource("3_vn05c")
+
+[node name="MainMenu" type="Button" parent="." unique_id=224551738]
+layout_mode = 0
+offset_left = 807.0
+offset_top = 673.0
+offset_right = 1127.0
+offset_bottom = 756.0
+text = "Main Menu"
+script = ExtResource("1_urhxa")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=2053574602]
+layout_mode = 0
+offset_left = 807.0
+offset_top = 776.0
+offset_right = 1127.0
+offset_bottom = 859.0
+text = "Quit"
+script = ExtResource("1_urhxa")
+graph = ExtResource("91_quit")

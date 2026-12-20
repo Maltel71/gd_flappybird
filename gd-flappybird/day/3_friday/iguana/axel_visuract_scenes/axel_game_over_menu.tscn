@@ -4,6 +4,9 @@
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_poa5v"]
 [ext_resource type="Resource" uid="uid://dukrtnq6dgo45" path="res://day/3_friday/iguana/axel_visuract_scenes/visuract_graphs/axel_game_over_menu_Axel_GameOver_Menu.tres" id="2_7hiru"]
 [ext_resource type="Resource" uid="uid://bdc4kiea8kj5k" path="res://day/3_friday/iguana/axel_visuract_scenes/visuract_graphs/axel_game_over_menu_Restart.tres" id="3_sw5yl"]
+[ext_resource type="Resource" uid="uid://baosrso8m387i" path="res://day/3_friday/iguana/axel_visuract_scenes/visuract_graphs/axel_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://bwpj1quorj4jn" path="res://day/3_friday/iguana/axel_visuract_scenes/visuract_graphs/axel_game_over_menu_Quit.tres" id="91_quit"]
+[ext_resource type="Texture2D" uid="uid://c5riumbe5ioj7" path="res://day/3_friday/iguana/axel_visuract_scenes/axel_button_quit.png" id="93_quiticon"]
 
 [node name="Axel_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +44,26 @@ offset_bottom = 634.0
 text = "Restart?"
 script = ExtResource("1_5jpim")
 graph = ExtResource("3_sw5yl")
+
+[node name="MainMenu" type="Button" parent="." unique_id=488106949]
+layout_mode = 0
+offset_left = 818.0
+offset_top = 654.0
+offset_right = 1138.0
+offset_bottom = 737.0
+text = "Main Menu"
+script = ExtResource("1_5jpim")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=321310449]
+layout_mode = 0
+offset_left = 809.0
+offset_top = 757.0
+offset_right = 1119.0
+offset_bottom = 835.0
+flat = true
+icon = ExtResource("93_quiticon")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_5jpim")
+graph = ExtResource("91_quit")

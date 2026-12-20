@@ -4,6 +4,8 @@
 [ext_resource type="Theme" uid="uid://c03fg3buohajv" path="res://malte/malte_theme.tres" id="1_xpgpf"]
 [ext_resource type="Resource" uid="uid://dv40y1bsd17ep" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_game_over_menu_Isabelle_GameOver_Menu.tres" id="2_uyfcn"]
 [ext_resource type="Resource" uid="uid://cpnss7mmfcapx" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_game_over_menu_Restart.tres" id="3_ooygn"]
+[ext_resource type="Resource" uid="uid://c4ax3p2skkaka" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://cj6ed3kno3f2p" path="res://day/3_friday/jaguar/isabelle_visuract_scenes/visuract_graphs/isabelle_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Isabelle_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 611.0
 text = "Restart?"
 script = ExtResource("1_rwx56")
 graph = ExtResource("3_ooygn")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1276272276]
+layout_mode = 0
+offset_left = 842.0
+offset_top = 631.0
+offset_right = 1162.0
+offset_bottom = 714.0
+text = "Main Menu"
+script = ExtResource("1_rwx56")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1629246225]
+layout_mode = 0
+offset_left = 842.0
+offset_top = 734.0
+offset_right = 1162.0
+offset_bottom = 817.0
+text = "Quit"
+script = ExtResource("1_rwx56")
+graph = ExtResource("91_quit")

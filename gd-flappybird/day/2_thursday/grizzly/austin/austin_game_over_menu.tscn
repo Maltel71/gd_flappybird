@@ -5,6 +5,10 @@
 [ext_resource type="Resource" uid="uid://digkqgdyfd1pe" path="res://day/2_thursday/grizzly/austin/visuract_graphs/austin_game_over_menu_Austin_GameOver_Menu.tres" id="2_ghuei"]
 [ext_resource type="Resource" uid="uid://dgg61jjfdd2ad" path="res://day/2_thursday/grizzly/austin/visuract_graphs/austin_game_over_menu_Restart.tres" id="3_x811q"]
 [ext_resource type="Texture2D" uid="uid://bvlxn5xxyugho" path="res://day/2_thursday/grizzly/austin/sprites/background.png" id="4_wiydb"]
+[ext_resource type="Resource" uid="uid://dp8oeiplft5pr" path="res://day/2_thursday/grizzly/austin/visuract_graphs/austin_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Texture2D" uid="uid://b52v4if2yfn0s" path="res://day/2_thursday/grizzly/austin/sprites/button_menu.png" id="92_mainmenuicon"]
+[ext_resource type="Resource" uid="uid://6o71qjcovbhl" path="res://day/2_thursday/grizzly/austin/visuract_graphs/austin_game_over_menu_Quit.tres" id="91_quit"]
+[ext_resource type="Texture2D" uid="uid://cpixptiyg7agm" path="res://day/2_thursday/grizzly/austin/sprites/button_quit.png" id="93_quiticon"]
 
 [node name="Austin_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -46,3 +50,29 @@ offset_bottom = 586.0
 text = "Restart"
 script = ExtResource("1_3wif1")
 graph = ExtResource("3_x811q")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1943546981]
+layout_mode = 0
+offset_left = 812.0
+offset_top = 606.0
+offset_right = 1048.0
+offset_bottom = 706.0
+flat = true
+icon = ExtResource("92_mainmenuicon")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_3wif1")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=385990742]
+layout_mode = 0
+offset_left = 780.0
+offset_top = 726.0
+offset_right = 1080.0
+offset_bottom = 826.0
+flat = true
+icon = ExtResource("93_quiticon")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_3wif1")
+graph = ExtResource("91_quit")

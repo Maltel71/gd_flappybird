@@ -38,6 +38,22 @@ nodes = [{
 },
 "position": Vector2(1240, 280),
 "type": "Send Signal"
+}, {
+"id": "VN112",
+"params": {
+"scene": [{
+"offset_x": 0.0,
+"offset_y": 40.0,
+"random_x": 0.0,
+"random_y": 0.0,
+"scene": "uid://cmqc8601svs7w",
+"spawn_point": "(what touched me)",
+"weight": 1.0,
+"where": "At a node"
+}]
+},
+"position": Vector2(560, 500),
+"type": "Spawn Scene"
 }]
 connections = [{
 "from": "VN108",
@@ -48,5 +64,8 @@ connections = [{
 }, {
 "from": "VN110",
 "to": "VN111"
+}, {
+"from": "VN108",
+"to": "VN112"
 }]
 scene_uid = "uid://d3e76iesiikx8"

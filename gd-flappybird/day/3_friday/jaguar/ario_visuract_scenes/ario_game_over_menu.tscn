@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_b50g4"]
 [ext_resource type="Resource" uid="uid://c1o8mlr2uuilq" path="res://day/3_friday/jaguar/ario_visuract_scenes/visuract_graphs/ario_game_over_menu_Ario_GameOver_Menu.tres" id="2_lno84"]
 [ext_resource type="Resource" uid="uid://deqlcrsif4gfn" path="res://day/3_friday/jaguar/ario_visuract_scenes/visuract_graphs/ario_game_over_menu_Restart.tres" id="3_i6a3r"]
+[ext_resource type="Resource" uid="uid://xq1yvpi0un80" path="res://day/3_friday/jaguar/ario_visuract_scenes/visuract_graphs/ario_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://6qa6t6pangvm" path="res://day/3_friday/jaguar/ario_visuract_scenes/visuract_graphs/ario_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Ario_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -39,3 +41,23 @@ offset_bottom = 480.0
 text = "Restart"
 script = ExtResource("1_b50g4")
 graph = ExtResource("3_i6a3r")
+
+[node name="MainMenu" type="Button" parent="." unique_id=899717633]
+layout_mode = 0
+offset_left = 925.6
+offset_top = 523.0
+offset_right = 1025.6
+offset_bottom = 554.0
+text = "Main Menu"
+script = ExtResource("1_b50g4")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=309230569]
+layout_mode = 0
+offset_left = 925.6
+offset_top = 574.0
+offset_right = 1025.6
+offset_bottom = 605.0
+text = "Quit"
+script = ExtResource("1_b50g4")
+graph = ExtResource("91_quit")

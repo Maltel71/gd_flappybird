@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://ngb4ws7vqufy" path="res://day/2_thursday/grizzly/emil/visuract_graphs/emil_game_over_menu_Emil_GameOver_Menu.tres" id="2_x4eq7"]
 [ext_resource type="Resource" uid="uid://cfia2n47tv7a7" path="res://day/2_thursday/grizzly/emil/visuract_graphs/emil_game_over_menu_Restart.tres" id="3_6siie"]
 [ext_resource type="Texture2D" uid="uid://ihs6b7211up0" path="res://day/2_thursday/grizzly/emil/sprites/emil_bg.png" id="4_6toxf"]
+[ext_resource type="Resource" uid="uid://d2ni4mkd5mqyo" path="res://day/2_thursday/grizzly/emil/visuract_graphs/emil_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://b741jfmmaccyp" path="res://day/2_thursday/grizzly/emil/visuract_graphs/emil_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Emil_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -47,3 +49,23 @@ offset_bottom = 975.0
 text = "Restart"
 script = ExtResource("1_iu65h")
 graph = ExtResource("3_6siie")
+
+[node name="MainMenu" type="Button" parent="." unique_id=721931211]
+layout_mode = 0
+offset_left = 1087.0
+offset_top = 892.0
+offset_right = 1407.0
+offset_bottom = 975.0
+text = "Main Menu"
+script = ExtResource("1_iu65h")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=1000094241]
+layout_mode = 0
+offset_left = 1427.0
+offset_top = 892.0
+offset_right = 1747.0
+offset_bottom = 975.0
+text = "Quit"
+script = ExtResource("1_iu65h")
+graph = ExtResource("91_quit")

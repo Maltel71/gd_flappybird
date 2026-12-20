@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://cmf2b8t3lm72d" path="res://addons/visuract/visuract_runtime.gd" id="1_xi3de"]
 [ext_resource type="Resource" uid="uid://c5th63kka7ec0" path="res://day/2_thursday/flamingo/milo/visuract_graphs/milo_game_over_menu_Milo_GameOver_Menu.tres" id="2_ydwl3"]
 [ext_resource type="Resource" uid="uid://csd4qewix32wr" path="res://day/2_thursday/flamingo/milo/visuract_graphs/milo_game_over_menu_Restart.tres" id="3_em5xs"]
+[ext_resource type="Resource" uid="uid://df81hy84f58pm" path="res://day/2_thursday/flamingo/milo/visuract_graphs/milo_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://d3f1lq41esdau" path="res://day/2_thursday/flamingo/milo/visuract_graphs/milo_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Milo_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -41,3 +43,23 @@ offset_bottom = 585.0
 text = "Restart?"
 script = ExtResource("1_xi3de")
 graph = ExtResource("3_em5xs")
+
+[node name="MainMenu" type="Button" parent="." unique_id=206492238]
+layout_mode = 0
+offset_left = 866.0
+offset_top = 605.0
+offset_right = 1186.0
+offset_bottom = 688.0
+text = "Main Menu"
+script = ExtResource("1_xi3de")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=574769608]
+layout_mode = 0
+offset_left = 866.0
+offset_top = 708.0
+offset_right = 1186.0
+offset_bottom = 791.0
+text = "Quit"
+script = ExtResource("1_xi3de")
+graph = ExtResource("91_quit")

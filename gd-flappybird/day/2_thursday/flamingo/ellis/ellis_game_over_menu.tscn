@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://dn732pj4bfhws" path="res://day/2_thursday/flamingo/ellis/visuract_graphs/ellis_game_over_menu_Ellis_GameOver_Menu.tres" id="2_gru6u"]
 [ext_resource type="Resource" uid="uid://51tgxmptwf6r" path="res://day/2_thursday/flamingo/ellis/visuract_graphs/ellis_game_over_menu_Restart.tres" id="3_i2a53"]
 [ext_resource type="Texture2D" uid="uid://7hl1f35lc1qc" path="res://day/2_thursday/flamingo/ellis/sprites/ellis_bg.png" id="4_ukhnr"]
+[ext_resource type="Resource" uid="uid://b81yq0dfk3l53" path="res://day/2_thursday/flamingo/ellis/visuract_graphs/ellis_game_over_menu_MainMenu.tres" id="90_mainmenu"]
+[ext_resource type="Resource" uid="uid://crvg4ipepmuy3" path="res://day/2_thursday/flamingo/ellis/visuract_graphs/ellis_game_over_menu_Quit.tres" id="91_quit"]
 
 [node name="Ellis_GameOver_Menu" type="Control" unique_id=1318623505]
 layout_mode = 3
@@ -47,3 +49,23 @@ offset_bottom = 662.0
 text = "Restart"
 script = ExtResource("1_qvmka")
 graph = ExtResource("3_i2a53")
+
+[node name="MainMenu" type="Button" parent="." unique_id=1357440634]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 682.0
+offset_right = 1141.0
+offset_bottom = 765.0
+text = "Main Menu"
+script = ExtResource("1_qvmka")
+graph = ExtResource("90_mainmenu")
+
+[node name="Quit" type="Button" parent="." unique_id=951864842]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 785.0
+offset_right = 1141.0
+offset_bottom = 868.0
+text = "Quit"
+script = ExtResource("1_qvmka")
+graph = ExtResource("91_quit")

@@ -9,7 +9,7 @@
 size = Vector2(259, 780)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0s0vq"]
-size = Vector2(36, 409)
+size = Vector2(36, 1956)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vwf7g"]
 size = Vector2(229, 756)
@@ -41,7 +41,7 @@ script = ExtResource("1_xa4da")
 graph = ExtResource("4_bkja4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=939799433]
-position = Vector2(63, -127.5)
+position = Vector2(233, -123)
 shape = SubResource("RectangleShape2D_0s0vq")
 debug_color = Color(0.7223907, 0.4787647, 0, 0.41960785)
 
