@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cdkxfobcoub5v" path="res://malte/sprites/malte_button_levels.png" id="4_gckm1"]
 [ext_resource type="Texture2D" uid="uid://da4n5ub4e06qv" path="res://malte/sprites/malte_button_settings.png" id="5_4fhrh"]
 [ext_resource type="Texture2D" uid="uid://c0hkrpmvsuyya" path="res://malte/sprites/malte_button_quit.png" id="6_41ras"]
+[ext_resource type="AudioStream" uid="uid://de3diy668e8p3" path="res://day/1_wednesday/anthelope/jun/malte_chillflutev2.wav" id="7_wa1oj"]
 
 [node name="StartMenu" type="Control" unique_id=828927188]
 layout_mode = 3
@@ -72,4 +73,7 @@ icon = ExtResource("6_41ras")
 flat = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=304609234]
+stream = ExtResource("7_wa1oj")
 volume_db = 1.0
+pitch_scale = 0.98
+autoplay = true

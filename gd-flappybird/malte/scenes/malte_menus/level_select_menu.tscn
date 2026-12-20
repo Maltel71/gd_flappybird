@@ -38,6 +38,7 @@
 [ext_resource type="Texture2D" uid="uid://52m256tiy47m" path="res://day/3_friday/kangaroo/grant_visuract_scenes/sprites/grant_spelare.png" id="34_b0gyu"]
 [ext_resource type="Texture2D" uid="uid://g3pbq3brgt6n" path="res://day/3_friday/kangaroo/oscar_visuract_scenes/oscar_spelare.png" id="35_lsj86"]
 [ext_resource type="Texture2D" uid="uid://bou30x8eosaxp" path="res://day/3_friday/kangaroo/thror_visuract_scenes/thor_spelare.png" id="36_8kypb"]
+[ext_resource type="AudioStream" uid="uid://de3diy668e8p3" path="res://day/1_wednesday/anthelope/jun/malte_chillflutev2.wav" id="39_ohhra"]
 
 [node name="LevelSelect_Menu" type="Control" unique_id=741347091]
 layout_mode = 3
@@ -127,4 +128,7 @@ theme_override_constants/outline_size = 9
 text = "<--Back   "
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=380305329]
-volume_db = -15.0
+stream = ExtResource("39_ohhra")
+volume_db = -10.0
+pitch_scale = 2.59
+autoplay = true
